@@ -1,0 +1,40 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.local
+.env.*.local
+
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+.output/
+
+# Python / Backend
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.db
+backend/*.db
+
+# Model weights downloads & logs
+*.log
+runs/
+.ultralytics/
+
+# Large media & zip archives (>100MB GitHub limit)
+*.zip
+traffic.zip
+output_*.mp4
+backend/output_*.mp4
+
+# OS generated files
+.DS_Store
+Thumbs.db
