@@ -268,7 +268,8 @@ init_db()
 # ─────────────────────────────────────────────────────────────────────────────
 # Model Suite Initialisation
 # ─────────────────────────────────────────────────────────────────────────────
-vehicle_model = YOLO('yolov8n.pt')
+VEHICLE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'yolov8n.pt')
+vehicle_model = YOLO(VEHICLE_MODEL_PATH if os.path.exists(VEHICLE_MODEL_PATH) else 'yolov8n.pt')
 print("[Stage 1a] YOLOv8 vehicle detector loaded.")
 
 TRAFFIC_LIGHT_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'traffic_light_best.pt')
