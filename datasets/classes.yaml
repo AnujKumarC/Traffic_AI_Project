@@ -1,0 +1,37 @@
+# Ultralytics YOLOv8 Dataset Class Definitions
+# Project: AI-Based Traffic Violation Detection & ANPR System
+
+path: ./datasets
+train: sample_images
+val: sample_images
+test: sample_images
+
+# Class Name Mappings across pipeline stages
+names:
+  # Stage 1: Vehicle Tracking Classes
+  0: car
+  1: motorcycle
+  2: bus
+  3: truck
+  4: auto_rickshaw
+  5: suv
+
+  # Stage 2: License Plate Class
+  6: license_plate
+
+  # Stage 3: Rider Safety & Helmet Classes
+  7: helmet
+  8: nhelmet
+  9: head
+  10: rider
+
+  # Stage 4: Traffic Signal Classes
+  11: red_light
+  12: yellow_light
+  13: green_light
+  14: off_light
+
+  # Stage 5: Lane Boundary Classes
+  15: solid_white_line
+  16: solid_yellow_line
+  17: dashed_line
