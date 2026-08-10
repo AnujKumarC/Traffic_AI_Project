@@ -1,0 +1,101 @@
+id,detection_id,camera_id,vehicle_type,plate_number,violation_type,location,fine_amount,status,timestamp
+1,,CAM-06,Auto,KA19PQ6789,Red Light Jumping,"Majestic, Bangalore",1000.0,Pending,2026-08-07 12:28:00
+2,,CAM-03,Bike,KA51AR7722,Wrong Way Driving,"Hebbal, Bangalore",2000.0,Paid,2026-08-07 21:12:00
+3,,CAM-03,Auto,KA51AR7722,Triple Riding,"Hebbal, Bangalore",2000.0,Pending,2026-08-07 22:25:00
+4,,CAM-05,Bike,KA01AB4589,No Helmet,"Electronic City, Bangalore",1000.0,Pending,2026-08-07 08:17:00
+5,,CAM-06,Truck,KA05MK7788,Overspeeding,"Majestic, Bangalore",1500.0,Pending,2026-08-07 12:23:00
+6,,CAM-03,Bus,KA27RS0123,Red Light Jumping,"Hebbal, Bangalore",1000.0,Paid,2026-08-07 10:32:00
+7,,CAM-06,Bike,KA09CD1234,Red Light Jumping,"Majestic, Bangalore",1000.0,Paid,2026-08-07 22:29:00
+8,,CAM-07,Auto,KA17EF5678,No Helmet,"Whitefield, Bangalore",1000.0,Pending,2026-08-07 14:36:00
+9,,CAM-08,SUV,KA02MN2345,Red Light Jumping,"Yeshwanthpur, Bangalore",1000.0,Paid,2026-08-07 13:01:00
+10,,CAM-06,Car,KA17EF5678,Red Light Jumping,"Majestic, Bangalore",1000.0,Pending,2026-08-07 15:00:00
+11,,CAM-06,Truck,KA17EF5678,Overspeeding,"Majestic, Bangalore",1500.0,Pending,2026-08-07 12:09:00
+12,,CAM-08,Car,KA01AB4589,Triple Riding,"Yeshwanthpur, Bangalore",2000.0,Pending,2026-08-07 07:29:00
+13,,CAM-08,Car,KA05MK7788,No Helmet,"Yeshwanthpur, Bangalore",1000.0,Pending,2026-08-07 19:54:00
+14,,CAM-04,Auto,KA51AR7722,No Helmet,"KR Puram, Bangalore",1000.0,Pending,2026-08-07 21:14:00
+15,,CAM-08,Bike,KA02MN2345,Triple Riding,"Yeshwanthpur, Bangalore",2000.0,Pending,2026-08-07 15:50:00
+16,,CAM-07,Car,KA05MK7788,Lane Violation,"Whitefield, Bangalore",500.0,Pending,2026-08-07 10:03:00
+17,,CAM-03,Bike,KA19PQ6789,Triple Riding,"Hebbal, Bangalore",2000.0,Pending,2026-08-07 09:24:00
+18,,CAM-05,Bus,KA33IJ3456,Lane Violation,"Electronic City, Bangalore",500.0,Pending,2026-08-07 16:48:00
+19,,CAM-04,Truck,KA19PQ6789,Lane Violation,"KR Puram, Bangalore",500.0,Paid,2026-08-07 11:43:00
+20,,CAM-01,Truck,KA22GH9012,Triple Riding,"Silk Board, Bangalore",2000.0,Paid,2026-08-07 22:30:00
+21,,CAM-05,Truck,KA27RS0123,Triple Riding,"Electronic City, Bangalore",2000.0,Paid,2026-08-07 12:35:00
+22,,CAM-06,Truck,KA01AB4589,Wrong Way Driving,"Majestic, Bangalore",2000.0,Pending,2026-08-07 17:43:00
+23,,CAM-02,Bike,KA19PQ6789,No Helmet,"MG Road, Bangalore",1000.0,Pending,2026-08-07 13:18:00
+24,,CAM-02,Bike,KA01AB4589,Red Light Jumping,"MG Road, Bangalore",1000.0,Pending,2026-08-07 09:08:00
+25,,CAM-01,Bike,KA02MN2345,Wrong Way Driving,"Silk Board, Bangalore",2000.0,Pending,2026-08-07 17:36:00
+26,,CAM-01,Car,KA51AR7722,Lane Violation,"Silk Board, Bangalore",500.0,Pending,2026-08-07 07:22:00
+27,,CAM-04,Auto,KA03TR9901,Triple Riding,"KR Puram, Bangalore",2000.0,Pending,2026-08-07 13:01:00
+28,,CAM-03,Car,KA02MN2345,Triple Riding,"Hebbal, Bangalore",2000.0,Paid,2026-08-07 14:51:00
+29,,CAM-07,Bus,KA01AB4589,No Helmet,"Whitefield, Bangalore",1000.0,Pending,2026-08-07 10:20:00
+30,,CAM-04,SUV,KA22GH9012,Overspeeding,"KR Puram, Bangalore",1500.0,Paid,2026-08-07 14:11:00
+31,,CAM-06,Car,KA01AB4589,Illegal U-Turn,"Majestic, Bangalore",500.0,Pending,2026-08-07 06:40:00
+32,,CAM-01,Bus,KA22GH9012,No Helmet,"Silk Board, Bangalore",1000.0,Paid,2026-08-07 10:46:00
+33,,CAM-08,SUV,KA22GH9012,Triple Riding,"Yeshwanthpur, Bangalore",2000.0,Pending,2026-08-07 07:00:00
+34,,CAM-02,Auto,KA33IJ3456,Lane Violation,"MG Road, Bangalore",500.0,Pending,2026-08-07 16:08:00
+35,,CAM-03,Bus,KA19PQ6789,Overspeeding,"Hebbal, Bangalore",1500.0,Pending,2026-08-07 15:00:00
+36,,CAM-01,Truck,KA01AB4589,Lane Violation,"Silk Board, Bangalore",500.0,Pending,2026-08-07 20:50:00
+37,,CAM-08,Auto,KA51AR7722,Wrong Way Driving,"Yeshwanthpur, Bangalore",2000.0,Pending,2026-08-07 10:02:00
+38,,CAM-01,Bus,KA01AB4589,Overspeeding,"Silk Board, Bangalore",1500.0,Pending,2026-08-07 16:17:00
+39,,CAM-04,Truck,KA09CD1234,Red Light Jumping,"KR Puram, Bangalore",1000.0,Pending,2026-08-07 15:22:00
+40,,CAM-06,SUV,KA03TR9901,No Helmet,"Majestic, Bangalore",1000.0,Pending,2026-08-07 14:51:00
+41,,CAM-05,Bike,KA19PQ6789,No Helmet,"Electronic City, Bangalore",1000.0,Pending,2026-08-07 14:08:00
+42,,CAM-02,Auto,KA51AR7722,Red Light Jumping,"MG Road, Bangalore",1000.0,Pending,2026-08-07 08:00:00
+43,,CAM-06,Auto,KA33IJ3456,Overspeeding,"Majestic, Bangalore",1500.0,Paid,2026-08-07 07:31:00
+44,,CAM-02,SUV,KA19PQ6789,Illegal U-Turn,"MG Road, Bangalore",500.0,Pending,2026-08-07 13:16:00
+45,,CAM-03,Truck,KA01AB4589,Wrong Way Driving,"Hebbal, Bangalore",2000.0,Pending,2026-08-07 18:35:00
+46,,CAM-03,Bus,KA27RS0123,Wrong Way Driving,"Hebbal, Bangalore",2000.0,Paid,2026-08-07 12:49:00
+47,,CAM-01,Bike,KA05MK7788,Red Light Jumping,"Silk Board, Bangalore",1000.0,Pending,2026-08-07 10:52:00
+48,,CAM-08,Auto,KA41KL7890,Triple Riding,"Yeshwanthpur, Bangalore",2000.0,Paid,2026-08-07 06:10:00
+49,,CAM-05,Bus,KA41KL7890,Wrong Way Driving,"Electronic City, Bangalore",2000.0,Pending,2026-08-07 22:01:00
+50,,CAM-06,Auto,KA19PQ6789,Illegal U-Turn,"Majestic, Bangalore",500.0,Pending,2026-08-07 20:20:00
+51,,CAM-04,Car,KA19PQ6789,No Helmet,"KR Puram, Bangalore",1000.0,Pending,2026-08-07 08:37:00
+52,,CAM-02,SUV,KA03TR9901,Lane Violation,"MG Road, Bangalore",500.0,Pending,2026-08-07 15:46:00
+53,,CAM-03,SUV,KA19PQ6789,Illegal U-Turn,"Hebbal, Bangalore",500.0,Pending,2026-08-07 13:04:00
+54,,CAM-07,Bus,KA05MK7788,Illegal U-Turn,"Whitefield, Bangalore",500.0,Pending,2026-08-06 07:16:00
+55,,CAM-07,Auto,KA19PQ6789,No Helmet,"Whitefield, Bangalore",1000.0,Pending,2026-08-06 13:02:00
+56,,CAM-06,Bike,KA02MN2345,No Helmet,"Majestic, Bangalore",1000.0,Pending,2026-08-06 15:43:00
+57,,CAM-04,Bus,KA51AR7722,Lane Violation,"KR Puram, Bangalore",500.0,Pending,2026-08-06 13:04:00
+58,,CAM-03,Bus,KA01AB4589,Wrong Way Driving,"Hebbal, Bangalore",2000.0,Paid,2026-08-06 11:12:00
+59,,CAM-03,Bus,KA02MN2345,No Helmet,"Hebbal, Bangalore",1000.0,Paid,2026-08-06 18:21:00
+60,,CAM-04,Car,KA33IJ3456,Red Light Jumping,"KR Puram, Bangalore",1000.0,Pending,2026-08-06 13:28:00
+61,,CAM-02,Auto,KA05MK7788,Lane Violation,"MG Road, Bangalore",500.0,Pending,2026-08-06 14:17:00
+62,,CAM-01,Bus,KA22GH9012,Red Light Jumping,"Silk Board, Bangalore",1000.0,Paid,2026-08-06 21:23:00
+63,,CAM-08,SUV,KA27RS0123,Overspeeding,"Yeshwanthpur, Bangalore",1500.0,Pending,2026-08-06 14:46:00
+64,,CAM-07,Auto,KA17EF5678,Overspeeding,"Whitefield, Bangalore",1500.0,Pending,2026-08-06 11:20:00
+65,,CAM-01,Auto,KA19PQ6789,Triple Riding,"Silk Board, Bangalore",2000.0,Pending,2026-08-06 16:57:00
+66,,CAM-06,Bus,KA19PQ6789,No Helmet,"Majestic, Bangalore",1000.0,Pending,2026-08-06 11:51:00
+67,,CAM-06,SUV,KA02MN2345,Overspeeding,"Majestic, Bangalore",1500.0,Pending,2026-08-06 09:32:00
+68,,CAM-01,SUV,KA09CD1234,Overspeeding,"Silk Board, Bangalore",1500.0,Paid,2026-08-06 06:27:00
+69,,CAM-03,Bus,KA51AR7722,Wrong Way Driving,"Hebbal, Bangalore",2000.0,Pending,2026-08-06 17:40:00
+70,,CAM-06,SUV,KA05MK7788,Lane Violation,"Majestic, Bangalore",500.0,Paid,2026-08-06 08:57:00
+71,,CAM-07,Car,KA03TR9901,Overspeeding,"Whitefield, Bangalore",1500.0,Paid,2026-08-06 20:55:00
+72,,CAM-08,Auto,KA09CD1234,Overspeeding,"Yeshwanthpur, Bangalore",1500.0,Pending,2026-08-06 20:27:00
+73,,CAM-05,Auto,KA05MK7788,Wrong Way Driving,"Electronic City, Bangalore",2000.0,Pending,2026-08-06 10:00:00
+74,,CAM-07,Car,KA09CD1234,Illegal U-Turn,"Whitefield, Bangalore",500.0,Pending,2026-08-06 17:01:00
+75,,CAM-08,Bus,KA01AB4589,Overspeeding,"Yeshwanthpur, Bangalore",1500.0,Pending,2026-08-06 17:15:00
+76,,CAM-03,Truck,KA33IJ3456,Lane Violation,"Hebbal, Bangalore",500.0,Pending,2026-08-06 15:28:00
+77,,CAM-05,Truck,KA05MK7788,Triple Riding,"Electronic City, Bangalore",2000.0,Pending,2026-08-06 13:52:00
+78,,CAM-01,Bus,KA41KL7890,Overspeeding,"Silk Board, Bangalore",1500.0,Paid,2026-08-06 14:33:00
+79,,CAM-05,SUV,KA05MK7788,Lane Violation,"Electronic City, Bangalore",500.0,Pending,2026-08-06 15:52:00
+80,,CAM-08,Bus,KA22GH9012,Lane Violation,"Yeshwanthpur, Bangalore",500.0,Pending,2026-08-06 10:38:00
+81,,CAM-03,Truck,KA41KL7890,Overspeeding,"Hebbal, Bangalore",1500.0,Pending,2026-08-06 12:22:00
+82,,CAM-02,Truck,KA09CD1234,Red Light Jumping,"MG Road, Bangalore",1000.0,Pending,2026-08-06 13:55:00
+83,,CAM-01,Bike,KA02MN2345,Overspeeding,"Silk Board, Bangalore",1500.0,Pending,2026-08-06 16:28:00
+84,,CAM-04,Truck,KA09CD1234,Red Light Jumping,"KR Puram, Bangalore",1000.0,Pending,2026-08-06 15:38:00
+85,,CAM-07,Bike,KA01AB4589,Illegal U-Turn,"Whitefield, Bangalore",500.0,Pending,2026-08-06 12:11:00
+86,,CAM-06,Bus,KA09CD1234,Illegal U-Turn,"Majestic, Bangalore",500.0,Pending,2026-08-06 12:45:00
+87,,CAM-07,Truck,KA05MK7788,Red Light Jumping,"Whitefield, Bangalore",1000.0,Pending,2026-08-06 20:56:00
+88,,CAM-04,Truck,KA09CD1234,Overspeeding,"KR Puram, Bangalore",1500.0,Pending,2026-08-06 07:07:00
+89,,CAM-04,Truck,KA01AB4589,No Helmet,"KR Puram, Bangalore",1000.0,Pending,2026-08-06 21:57:00
+90,,CAM-02,SUV,KA02MN2345,Triple Riding,"MG Road, Bangalore",2000.0,Pending,2026-08-06 14:12:00
+91,,CAM-03,Auto,KA41KL7890,No Helmet,"Hebbal, Bangalore",1000.0,Pending,2026-08-06 21:31:00
+92,,CAM-06,Auto,KA05MK7788,No Helmet,"Majestic, Bangalore",1000.0,Paid,2026-08-06 09:03:00
+93,,CAM-06,Car,KA27RS0123,Lane Violation,"Majestic, Bangalore",500.0,Pending,2026-08-06 08:44:00
+94,,CAM-08,Bike,KA05MK7788,Illegal U-Turn,"Yeshwanthpur, Bangalore",500.0,Paid,2026-08-06 20:40:00
+95,,CAM-06,Bus,KA03TR9901,Wrong Way Driving,"Majestic, Bangalore",2000.0,Pending,2026-08-06 16:51:00
+96,,CAM-01,Truck,KA09CD1234,Triple Riding,"Silk Board, Bangalore",2000.0,Pending,2026-08-06 08:19:00
+97,,CAM-08,Bike,KA01AB4589,Illegal U-Turn,"Yeshwanthpur, Bangalore",500.0,Pending,2026-08-06 12:15:00
+98,,CAM-02,Bus,KA05MK7788,Overspeeding,"MG Road, Bangalore",1500.0,Pending,2026-08-06 11:41:00
+99,,CAM-03,Car,KA03TR9901,No Helmet,"Hebbal, Bangalore",1000.0,Pending,2026-08-06 15:13:00
+100,,CAM-07,Bus,KA01AB4589,Overspeeding,"Whitefield, Bangalore",1500.0,Pending,2026-08-06 19:09:00

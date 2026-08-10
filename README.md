@@ -32,12 +32,14 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 
 ---
 
-## 📚 Documentation & Presentation
+## 📚 Documentation, Datasets & Presentation
 
-Project documentation, presentation slides, and formal report are available in the [`docs/`](docs/) directory:
+Project documentation, presentation slides, datasets info, and system logs are organized across the following directories:
 
 - 📊 **[Project Presentation Slides (`.pptx`)](docs/nvidia%20internship%20ppt.pptx)**: Visual slide deck covering AI system architecture, deep learning models, ANPR workflow, and performance results.
-- 📄 **[Project Technical Report (`.docx`)](docs/nvidia%20internship%20report.docx)**: Detailed technical report detailing implementation, dataset overview, multi-pass detection pipeline, and benchmarks.
+- 📄 **[Project Technical Report (`.docx`)](docs/nvidia%20internship%20report.docx)**: Comprehensive technical report detailing implementation, dataset overview, multi-pass detection pipeline, and benchmarks.
+- 📂 **[Model Datasets & Training Info](data/DATASET_INFO.md)**: Dataset sources, class definitions, train/val/test splits, YOLO annotations format, and sample test media (`data/test_video.mp4`).
+- 📈 **[System & Detection Audit Logs](logs/README.md)**: Exported violation CSV logs (`logs/sample_violations_log.csv`), ANPR OCR detection logs (`logs/sample_anpr_records.csv`), and runtime execution trace (`logs/system_pipeline.log`).
 
 ---
 
@@ -93,6 +95,14 @@ Traffic_AI_Project/
 ├── docs/
 │   ├── nvidia internship ppt.pptx     # Project presentation slides
 │   └── nvidia internship report.docx  # Detailed project technical report
+├── data/
+│   ├── DATASET_INFO.md                # Dataset documentation & YOLO schemas
+│   └── test_video.mp4                 # Sample CCTV input video stream
+├── logs/
+│   ├── README.md                      # Log formats & database export guide
+│   ├── sample_violations_log.csv      # Exported traffic violations ledger (CSV)
+│   ├── sample_anpr_records.csv        # Exported ANPR detection logs (CSV)
+│   └── system_pipeline.log            # System execution runtime trace log
 ├── backend/
 │   ├── main.py                   # FastAPI REST API & AI Inference Pipeline
 │   ├── requirements.txt          # Production Python dependencies

@@ -1,0 +1,101 @@
+id,plate_number,ocr_confidence,vehicle_type,camera_id,location,timestamp
+1,KA19PQ6789,0.98,SUV,CAM-03,"Hebbal, Bangalore",2026-07-15 20:10:16
+2,KA03TR9901,0.9,Auto,CAM-08,"Yeshwanthpur, Bangalore",2026-07-28 20:10:16
+3,KA27RS0123,0.7,SUV,CAM-01,"Silk Board, Bangalore",2026-08-06 20:10:16
+4,KA33IJ3456,0.88,Car,CAM-08,"Yeshwanthpur, Bangalore",2026-07-19 20:10:16
+5,KA17EF5678,0.81,Truck,CAM-04,"KR Puram, Bangalore",2026-07-10 20:10:16
+6,KA27RS0123,0.92,SUV,CAM-06,"Majestic, Bangalore",2026-07-18 20:10:16
+7,KA51AR7722,0.84,Truck,CAM-08,"Yeshwanthpur, Bangalore",2026-07-24 20:10:16
+8,KA09CD1234,0.99,Bike,CAM-03,"Hebbal, Bangalore",2026-07-30 20:10:16
+9,KA22GH9012,0.69,Bike,CAM-05,"Electronic City, Bangalore",2026-08-06 20:10:16
+10,KA27RS0123,0.83,Car,CAM-05,"Electronic City, Bangalore",2026-08-06 20:10:16
+11,KA05MK7788,0.8,SUV,CAM-06,"Majestic, Bangalore",2026-07-27 20:10:16
+12,KA17EF5678,0.68,Bus,CAM-08,"Yeshwanthpur, Bangalore",2026-07-13 20:10:16
+13,KA41KL7890,0.79,Auto,CAM-07,"Whitefield, Bangalore",2026-07-26 20:10:16
+14,KA19PQ6789,0.97,Bike,CAM-01,"Silk Board, Bangalore",2026-07-08 20:10:16
+15,KA22GH9012,0.88,Car,CAM-07,"Whitefield, Bangalore",2026-07-29 20:10:16
+16,KA05MK7788,0.85,Bus,CAM-08,"Yeshwanthpur, Bangalore",2026-07-30 20:10:16
+17,KA27RS0123,0.85,Bike,CAM-08,"Yeshwanthpur, Bangalore",2026-08-01 20:10:16
+18,KA33IJ3456,0.68,Car,CAM-07,"Whitefield, Bangalore",2026-07-31 20:10:16
+19,KA05MK7788,0.93,Bus,CAM-05,"Electronic City, Bangalore",2026-07-12 20:10:16
+20,KA03TR9901,0.69,SUV,CAM-03,"Hebbal, Bangalore",2026-07-13 20:10:16
+21,KA41KL7890,0.92,SUV,CAM-02,"MG Road, Bangalore",2026-08-07 20:10:16
+22,KA51AR7722,0.85,Truck,CAM-02,"MG Road, Bangalore",2026-07-15 20:10:16
+23,KA17EF5678,0.79,Truck,CAM-03,"Hebbal, Bangalore",2026-08-01 20:10:16
+24,KA03TR9901,0.8,Car,CAM-04,"KR Puram, Bangalore",2026-08-02 20:10:16
+25,KA17EF5678,0.67,Bike,CAM-03,"Hebbal, Bangalore",2026-07-26 20:10:16
+26,KA09CD1234,0.68,Car,CAM-05,"Electronic City, Bangalore",2026-07-09 20:10:16
+27,KA27RS0123,0.87,Truck,CAM-01,"Silk Board, Bangalore",2026-08-07 20:10:16
+28,KA22GH9012,0.88,Truck,CAM-07,"Whitefield, Bangalore",2026-08-03 20:10:16
+29,KA03TR9901,0.75,SUV,CAM-05,"Electronic City, Bangalore",2026-07-09 20:10:16
+30,KA19PQ6789,0.82,SUV,CAM-01,"Silk Board, Bangalore",2026-07-31 20:10:16
+31,KA02MN2345,0.86,Bus,CAM-02,"MG Road, Bangalore",2026-07-20 20:10:16
+32,KA09CD1234,0.66,Auto,CAM-05,"Electronic City, Bangalore",2026-07-11 20:10:16
+33,KA17EF5678,0.72,SUV,CAM-08,"Yeshwanthpur, Bangalore",2026-07-18 20:10:16
+34,KA41KL7890,0.92,Bus,CAM-06,"Majestic, Bangalore",2026-08-07 20:10:16
+35,KA51AR7722,0.88,Bike,CAM-01,"Silk Board, Bangalore",2026-07-28 20:10:16
+36,KA05MK7788,0.97,Auto,CAM-01,"Silk Board, Bangalore",2026-08-04 20:10:16
+37,KA19PQ6789,0.98,Bus,CAM-04,"KR Puram, Bangalore",2026-07-26 20:10:16
+38,KA09CD1234,0.95,Car,CAM-06,"Majestic, Bangalore",2026-08-07 20:10:16
+39,KA41KL7890,0.72,Car,CAM-01,"Silk Board, Bangalore",2026-07-17 20:10:16
+40,KA33IJ3456,0.71,Truck,CAM-03,"Hebbal, Bangalore",2026-07-28 20:10:16
+41,KA19PQ6789,0.95,Truck,CAM-08,"Yeshwanthpur, Bangalore",2026-07-22 20:10:16
+42,KA01AB4589,0.91,SUV,CAM-01,"Silk Board, Bangalore",2026-07-11 20:10:16
+43,KA51AR7722,0.69,Car,CAM-07,"Whitefield, Bangalore",2026-07-22 20:10:16
+44,KA27RS0123,0.78,Bike,CAM-08,"Yeshwanthpur, Bangalore",2026-07-19 20:10:16
+45,KA02MN2345,0.93,Bus,CAM-05,"Electronic City, Bangalore",2026-07-22 20:10:16
+46,KA17EF5678,0.72,Car,CAM-06,"Majestic, Bangalore",2026-07-17 20:10:16
+47,KA01AB4589,0.87,Auto,CAM-03,"Hebbal, Bangalore",2026-07-21 20:10:16
+48,KA05MK7788,0.96,Car,CAM-03,"Hebbal, Bangalore",2026-07-26 20:10:16
+49,KA05MK7788,0.75,Auto,CAM-03,"Hebbal, Bangalore",2026-07-13 20:10:16
+50,KA22GH9012,0.93,Bus,CAM-04,"KR Puram, Bangalore",2026-07-15 20:10:16
+51,KA51AR7722,0.94,Car,CAM-06,"Majestic, Bangalore",2026-08-07 20:10:16
+52,KA02MN2345,0.78,Truck,CAM-08,"Yeshwanthpur, Bangalore",2026-07-29 20:10:16
+53,KA02MN2345,0.8,Car,CAM-02,"MG Road, Bangalore",2026-07-18 20:10:16
+54,KA27RS0123,0.98,Auto,CAM-01,"Silk Board, Bangalore",2026-07-21 20:10:16
+55,KA03TR9901,0.73,Bike,CAM-08,"Yeshwanthpur, Bangalore",2026-07-27 20:10:16
+56,KA27RS0123,0.83,SUV,CAM-07,"Whitefield, Bangalore",2026-07-21 20:10:16
+57,KA17EF5678,0.73,Bus,CAM-01,"Silk Board, Bangalore",2026-07-23 20:10:16
+58,KA05MK7788,0.97,SUV,CAM-05,"Electronic City, Bangalore",2026-07-17 20:10:16
+59,KA01AB4589,0.9,Bus,CAM-07,"Whitefield, Bangalore",2026-08-05 20:10:16
+60,KA19PQ6789,0.98,SUV,CAM-03,"Hebbal, Bangalore",2026-08-04 20:10:16
+61,KA41KL7890,0.75,Truck,CAM-01,"Silk Board, Bangalore",2026-07-09 20:10:16
+62,KA51AR7722,0.8,Truck,CAM-05,"Electronic City, Bangalore",2026-07-10 20:10:16
+63,KA02MN2345,0.91,SUV,CAM-06,"Majestic, Bangalore",2026-07-14 20:10:16
+64,KA33IJ3456,0.76,SUV,CAM-06,"Majestic, Bangalore",2026-08-07 20:10:16
+65,KA33IJ3456,0.69,Bike,CAM-01,"Silk Board, Bangalore",2026-07-17 20:10:16
+66,KA22GH9012,0.79,Bike,CAM-05,"Electronic City, Bangalore",2026-07-29 20:10:16
+67,KA41KL7890,0.7,SUV,CAM-07,"Whitefield, Bangalore",2026-08-03 20:10:16
+68,KA27RS0123,0.96,Bike,CAM-06,"Majestic, Bangalore",2026-07-20 20:10:16
+69,KA01AB4589,0.71,Auto,CAM-04,"KR Puram, Bangalore",2026-08-06 20:10:16
+70,KA17EF5678,0.69,Bus,CAM-07,"Whitefield, Bangalore",2026-07-11 20:10:16
+71,KA51AR7722,0.68,Auto,CAM-05,"Electronic City, Bangalore",2026-07-30 20:10:16
+72,KA51AR7722,0.73,Bus,CAM-02,"MG Road, Bangalore",2026-07-24 20:10:16
+73,KA01AB4589,0.84,Truck,CAM-03,"Hebbal, Bangalore",2026-08-04 20:10:16
+74,KA05MK7788,0.95,Bike,CAM-06,"Majestic, Bangalore",2026-07-28 20:10:16
+75,KA03TR9901,0.68,Auto,CAM-01,"Silk Board, Bangalore",2026-07-20 20:10:16
+76,KA01AB4589,0.95,Bus,CAM-04,"KR Puram, Bangalore",2026-07-16 20:10:16
+77,KA01AB4589,0.93,Car,CAM-06,"Majestic, Bangalore",2026-07-26 20:10:16
+78,KA27RS0123,0.9,Bike,CAM-05,"Electronic City, Bangalore",2026-07-29 20:10:16
+79,KA05MK7788,0.83,SUV,CAM-08,"Yeshwanthpur, Bangalore",2026-07-12 20:10:16
+80,KA19PQ6789,0.71,Car,CAM-06,"Majestic, Bangalore",2026-07-11 20:10:16
+81,KA33IJ3456,0.91,Truck,CAM-06,"Majestic, Bangalore",2026-07-31 20:10:16
+82,KA19PQ6789,0.86,Bus,CAM-08,"Yeshwanthpur, Bangalore",2026-07-09 20:10:16
+83,KA05MK7788,0.71,Truck,CAM-04,"KR Puram, Bangalore",2026-07-23 20:10:16
+84,KA05MK7788,0.69,Truck,CAM-07,"Whitefield, Bangalore",2026-07-27 20:10:16
+85,KA02MN2345,0.88,Auto,CAM-07,"Whitefield, Bangalore",2026-07-21 20:10:16
+86,KA17EF5678,0.82,Truck,CAM-06,"Majestic, Bangalore",2026-07-25 20:10:16
+87,KA05MK7788,0.78,Auto,CAM-04,"KR Puram, Bangalore",2026-08-04 20:10:16
+88,KA27RS0123,0.73,Bike,CAM-04,"KR Puram, Bangalore",2026-08-07 20:10:16
+89,KA03TR9901,0.98,Truck,CAM-05,"Electronic City, Bangalore",2026-07-28 20:10:16
+90,KA27RS0123,0.8,Bus,CAM-01,"Silk Board, Bangalore",2026-07-19 20:10:16
+91,KA22GH9012,0.87,Bike,CAM-01,"Silk Board, Bangalore",2026-08-05 20:10:16
+92,KA33IJ3456,0.76,Bike,CAM-05,"Electronic City, Bangalore",2026-07-23 20:10:16
+93,KA19PQ6789,0.88,Truck,CAM-07,"Whitefield, Bangalore",2026-07-18 20:10:16
+94,KA01AB4589,0.69,Truck,CAM-04,"KR Puram, Bangalore",2026-08-07 20:10:16
+95,KA01AB4589,0.69,Bike,CAM-04,"KR Puram, Bangalore",2026-07-19 20:10:16
+96,KA51AR7722,0.72,Truck,CAM-05,"Electronic City, Bangalore",2026-07-29 20:10:16
+97,KA05MK7788,0.74,Truck,CAM-03,"Hebbal, Bangalore",2026-07-14 20:10:16
+98,KA19PQ6789,0.97,Bus,CAM-06,"Majestic, Bangalore",2026-07-24 20:10:16
+99,KA17EF5678,0.77,Car,CAM-04,"KR Puram, Bangalore",2026-08-02 20:10:16
+100,KA22GH9012,0.91,Auto,CAM-04,"KR Puram, Bangalore",2026-07-31 20:10:16
