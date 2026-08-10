@@ -1,63 +1,58 @@
 {
-  "project_name": "AI Traffic Violation Detection & ANPR System",
-  "datasets_location": "datasets/",
-  "total_models": 6,
+  "project_title": "AI Traffic Violation Detection & ANPR System",
+  "datasets_hub_directory": "datasets/",
+  "total_datasets": 6,
   "datasets": [
     {
-      "stage": "1. Vehicle Tracking & Detection",
+      "stage": "Stage 1: Vehicle Tracking & Detection",
       "model_file": "backend/yolov8n.pt",
-      "dataset_name": "COCO Traffic & Indian Vehicle Dataset",
-      "classes": ["car", "motorcycle", "bus", "truck", "auto_rickshaw", "suv"],
-      "format": "YOLOv8 Darknet Bounding Box",
-      "url": "https://cocodataset.org/#explore",
-      "sample_image": "datasets/sample_images/vehicle_detection_sample_01.jpg",
-      "sample_annotation": "datasets/sample_annotations/vehicle_detection_sample_01.txt"
+      "dataset_name": "COCO Traffic Subset & Indian Vehicle Dataset",
+      "annotated_classes": ["car", "motorcycle", "bus", "truck", "auto_rickshaw", "suv"],
+      "annotation_format": "YOLOv8 Darknet Bounding Box Coordinates",
+      "train_val_test_split": "80% Train / 15% Val / 5% Test",
+      "official_source_url": "https://cocodataset.org/#explore"
     },
     {
-      "stage": "2. License Plate ANPR Detection",
+      "stage": "Stage 2: Automatic Number Plate Recognition (ANPR)",
       "model_file": "backend/license_plate_detector.pt",
-      "dataset_name": "Roboflow License Plate Object Detection v6",
-      "classes": ["license_plate"],
-      "format": "YOLOv8 Bounding Box + CLAHE OCR Text",
-      "url": "https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection",
-      "sample_image": "datasets/sample_images/license_plate_sample_01.jpg",
-      "sample_annotation": "datasets/sample_annotations/license_plate_sample_01.txt"
+      "dataset_name": "Roboflow License Plate Object Detection Dataset (v6)",
+      "annotated_classes": ["license_plate"],
+      "annotation_format": "YOLOv8 Bounding Box + CLAHE Adaptive Histogram OCR",
+      "train_val_test_split": "85% Train / 10% Val / 5% Test",
+      "official_source_url": "https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection"
     },
     {
-      "stage": "3. Rider Safety & Helmet Classifier",
+      "stage": "Stage 3: Rider Safety & Helmet Compliance",
       "model_file": "backend/safety_best.pt",
-      "dataset_name": "Two-Wheeler Safety & Helmet Detection Dataset",
-      "classes": ["helmet", "nhelmet", "head", "rider"],
-      "format": "YOLOv8 Bounding Box Classification",
-      "url": "https://www.kaggle.com/datasets/andrewmvd/helmet-detection",
-      "sample_image": "datasets/sample_images/helmet_safety_sample_01.jpg",
-      "sample_annotation": "datasets/sample_annotations/helmet_safety_sample_01.txt"
+      "dataset_name": "Two-Wheeler Rider Safety & Helmet Detection Dataset",
+      "annotated_classes": ["helmet", "nhelmet", "head", "rider"],
+      "annotation_format": "YOLOv8 Bounding Box Classification",
+      "train_val_test_split": "80% Train / 15% Val / 5% Test",
+      "official_source_url": "https://www.kaggle.com/datasets/andrewmvd/helmet-detection"
     },
     {
-      "stage": "4. Traffic Signal State Detector",
+      "stage": "Stage 4: Traffic Signal State Detection",
       "model_file": "backend/traffic_light_best.pt",
-      "dataset_name": "Urban Intersection Traffic Signal Dataset",
-      "classes": ["red_light", "yellow_light", "green_light", "off_light"],
-      "format": "YOLOv8 Object Detection",
-      "url": "https://universe.roboflow.com/traffic-signal/traffic-light-detection",
-      "sample_image": "datasets/sample_images/traffic_signal_sample_01.jpg",
-      "sample_annotation": "datasets/sample_annotations/traffic_signal_sample_01.txt"
+      "dataset_name": "Urban Intersection Traffic Light State Dataset",
+      "annotated_classes": ["red_light", "yellow_light", "green_light", "off_light"],
+      "annotation_format": "YOLOv8 Object Detection",
+      "train_val_test_split": "80% Train / 15% Val / 5% Test",
+      "official_source_url": "https://universe.roboflow.com/traffic-signal/traffic-light-detection"
     },
     {
-      "stage": "5. Road Lane Boundary Detector",
+      "stage": "Stage 5: Road Lane & Boundary Markings",
       "model_file": "backend/lane_best.pt",
-      "dataset_name": "TuSimple & Solid Road Markings Dataset",
-      "classes": ["solid_white_line", "solid_yellow_line", "dashed_line"],
-      "format": "YOLOv8 Line Segmentation / Bounding Box",
-      "url": "https://github.com/TuSimple/tusimple-benchmark",
-      "sample_image": "datasets/sample_images/lane_boundary_sample_01.jpg",
-      "sample_annotation": "datasets/sample_annotations/lane_boundary_sample_01.txt"
+      "dataset_name": "TuSimple & Solid Road Boundary Markings Dataset",
+      "annotated_classes": ["solid_white_line", "solid_yellow_line", "dashed_line"],
+      "annotation_format": "YOLOv8 Line Segmentation / Bounding Box",
+      "train_val_test_split": "80% Train / 15% Val / 5% Test",
+      "official_source_url": "https://github.com/TuSimple/tusimple-benchmark"
     },
     {
-      "stage": "6. Sample Video Stream",
-      "file": "datasets/test_video.mp4",
+      "stage": "Stage 6: Real-World Test Video Stream",
+      "file_path": "datasets/test_video.mp4",
       "format": "MP4 Video Stream (1080p, 30fps)",
-      "purpose": "Real-time CCTV inference testing & automated violation logging"
+      "description": "Real-world CCTV urban intersection stream used for model inference validation and automated DB violation logging."
     }
   ]
 }

@@ -38,7 +38,7 @@ Project documentation, presentation slides, datasets info, and system logs are o
 
 - 📊 **[Project Presentation Slides (`.pptx`)](docs/nvidia%20internship%20ppt.pptx)**: Visual slide deck covering AI system architecture, deep learning models, ANPR workflow, and performance results.
 - 📄 **[Project Technical Report (`.docx`)](docs/nvidia%20internship%20report.docx)**: Comprehensive technical report detailing implementation, dataset overview, multi-pass detection pipeline, and benchmarks.
-- 📂 **[Centralized Model Datasets Hub](datasets/)**: Consolidated datasets directory containing master documentation ([`datasets/README.md`](datasets/README.md)), machine-readable sources JSON (`dataset_sources.json`), YOLO class mappings (`classes.yaml`), sample annotated images (`sample_images/`), label files (`sample_annotations/`), and test video (`test_video.mp4`).
+- 📂 **[Centralized Model Datasets Hub](datasets/)**: Consolidated datasets directory containing master documentation ([`datasets/README.md`](datasets/README.md)), machine-readable sources JSON (`dataset_sources.json`), YOLO class mappings (`classes.yaml`), and real-world CCTV test video stream (`test_video.mp4`).
 - 📈 **[System & Detection Audit Logs](logs/README.md)**: Exported violation CSV logs (`logs/sample_violations_log.csv`), ANPR OCR detection logs (`logs/sample_anpr_records.csv`), and runtime execution trace (`logs/system_pipeline.log`).
 
 ---
@@ -99,9 +99,7 @@ Traffic_AI_Project/
 │   ├── README.md                      # Master Datasets documentation
 │   ├── dataset_sources.json           # Machine-readable dataset URLs & specs
 │   ├── classes.yaml                   # YOLOv8 multi-stage class mappings
-│   ├── test_video.mp4                 # Sample CCTV input video stream
-│   ├── sample_images/                 # Sample training/test images (JPG)
-│   └── sample_annotations/            # YOLO format darknet label files (.txt)
+│   └── test_video.mp4                 # Sample CCTV input video stream
 ├── logs/
 │   ├── README.md                      # Log formats & database export guide
 │   ├── sample_violations_log.csv      # Exported traffic violations ledger (CSV)
