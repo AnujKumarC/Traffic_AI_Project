@@ -1,10 +1,11 @@
 {
   "project_title": "AI Traffic Violation Detection & ANPR System",
   "datasets_hub_directory": "datasets/",
-  "total_datasets": 6,
+  "total_datasets": 7,
   "datasets": [
     {
-      "stage": "Stage 1: Vehicle Tracking & Detection",
+      "id": 1,
+      "stage": "Vehicle Tracking & Detection",
       "model_file": "backend/yolov8n.pt",
       "dataset_name": "COCO Traffic Subset & Indian Vehicle Dataset",
       "annotated_classes": ["car", "motorcycle", "bus", "truck", "auto_rickshaw", "suv"],
@@ -13,7 +14,8 @@
       "official_source_url": "https://cocodataset.org/#explore"
     },
     {
-      "stage": "Stage 2: Automatic Number Plate Recognition (ANPR)",
+      "id": 2,
+      "stage": "Automatic Number Plate Recognition (ANPR)",
       "model_file": "backend/license_plate_detector.pt",
       "dataset_name": "Roboflow License Plate Object Detection Dataset (v6)",
       "annotated_classes": ["license_plate"],
@@ -22,7 +24,8 @@
       "official_source_url": "https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection"
     },
     {
-      "stage": "Stage 3: Rider Safety & Helmet Compliance",
+      "id": 3,
+      "stage": "Rider Safety & Helmet Compliance",
       "model_file": "backend/safety_best.pt",
       "dataset_name": "Two-Wheeler Rider Safety & Helmet Detection Dataset",
       "annotated_classes": ["helmet", "nhelmet", "head", "rider"],
@@ -31,7 +34,8 @@
       "official_source_url": "https://www.kaggle.com/datasets/andrewmvd/helmet-detection"
     },
     {
-      "stage": "Stage 4: Traffic Signal State Detection",
+      "id": 4,
+      "stage": "Traffic Signal State Detection",
       "model_file": "backend/traffic_light_best.pt",
       "dataset_name": "Urban Intersection Traffic Light State Dataset",
       "annotated_classes": ["red_light", "yellow_light", "green_light", "off_light"],
@@ -40,7 +44,8 @@
       "official_source_url": "https://universe.roboflow.com/traffic-signal/traffic-light-detection"
     },
     {
-      "stage": "Stage 5: Road Lane & Boundary Markings",
+      "id": 5,
+      "stage": "Road Lane & Boundary Markings",
       "model_file": "backend/lane_best.pt",
       "dataset_name": "TuSimple & Solid Road Boundary Markings Dataset",
       "annotated_classes": ["solid_white_line", "solid_yellow_line", "dashed_line"],
@@ -49,7 +54,18 @@
       "official_source_url": "https://github.com/TuSimple/tusimple-benchmark"
     },
     {
-      "stage": "Stage 6: Real-World Test Video Stream",
+      "id": 6,
+      "stage": "Wrong-Way Motion Trajectory Analysis",
+      "model_file": "backend/wrong_way_best.pt",
+      "dataset_name": "Sequential Traffic CCTV Trajectory Dataset",
+      "annotated_classes": ["vehicle_vector", "reverse_flow"],
+      "annotation_format": "Temporal Vector Trajectory Tracking",
+      "train_val_test_split": "80% Train / 20% Val",
+      "official_source_url": "https://github.com/AnujKumarC/Traffic_AI_Project"
+    },
+    {
+      "id": 7,
+      "stage": "Real-World Test Video Stream",
       "file_path": "datasets/test_video.mp4",
       "format": "MP4 Video Stream (1080p, 30fps)",
       "description": "Real-world CCTV urban intersection stream used for model inference validation and automated DB violation logging."

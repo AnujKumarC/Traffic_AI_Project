@@ -1,21 +1,22 @@
-# 📂 Project Datasets Hub
+# 📂 Centralized Project Datasets Hub
 
-This directory serves as the centralized repository hub for all deep learning training datasets, source references, class mapping schemas, and test media powering the **AI Traffic Violation Detection & ANPR System**.
+This directory serves as the official centralized hub for all deep learning training datasets, source references, annotation specs, class mappings, and testing media powering the **AI Traffic Violation Detection & ANPR System**.
 
 ---
 
-## 📊 Comprehensive Datasets & Training Matrix
+## 📊 Complete Datasets & Training Matrix
 
 The system integrates multi-stage YOLOv8 computer vision models fine-tuned on specialized real-world traffic datasets:
 
-| Pipeline Stage | Model File | Dataset Name & Provider | Annotated Classes | Annotation Format | Train / Val / Test Split | Official Dataset Source |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Vehicle Detector** | `backend/yolov8n.pt` | COCO Traffic & Indian Vehicle Dataset | `car`, `motorcycle`, `bus`, `truck`, `auto`, `suv` | YOLOv8 Bounding Box | 80% / 15% / 5% | [COCO Dataset](https://cocodataset.org/#explore) |
-| **2. License Plate ANPR** | `backend/license_plate_detector.pt` | Roboflow License Plate Detection (v6) | `license_plate` | Bounding Box + CLAHE Adaptive OCR | 85% / 10% / 5% | [Roboflow ANPR Dataset](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
-| **3. Helmet & Rider Safety** | `backend/safety_best.pt` | Two-Wheeler Safety & Helmet Dataset | `helmet`, `nhelmet`, `head`, `rider` | YOLOv8 Classification | 80% / 15% / 5% | [Kaggle Helmet Dataset](https://www.kaggle.com/datasets/andrewmvd/helmet-detection) |
-| **4. Traffic Signal State** | `backend/traffic_light_best.pt` | Urban Intersection Traffic Signal Dataset | `red`, `yellow`, `green`, `off` | YOLOv8 Bounding Box | 80% / 15% / 5% | [Roboflow Signal Dataset](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
-| **5. Road Lane Boundary** | `backend/lane_best.pt` | TuSimple & Solid Road Markings | `solid_white_line`, `solid_yellow_line`, `dashed_line` | YOLOv8 Segmentation | 80% / 15% / 5% | [TuSimple Dataset](https://github.com/TuSimple/tusimple-benchmark) |
-| **6. Sample Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Real-world traffic MP4 (1080p, 30fps) | Test Input Stream | Inference Benchmark | Included in `datasets/` |
+| # | Pipeline Stage | Model File | Official Dataset Name & Source | Annotated Classes | Purpose & Function | Dataset Source Link |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Vehicle Detector** | `backend/yolov8n.pt` | COCO Traffic & Indian Vehicle Dataset | `car`, `motorcycle`, `bus`, `truck`, `auto`, `suv` | Multi-class vehicle tracking & localization | [COCO Dataset](https://cocodataset.org/#explore) |
+| **2** | **ANPR License Plate** | `backend/license_plate_detector.pt` | Roboflow License Plate Detection Dataset (v6) | `license_plate` | Plate crop localization for CLAHE & EasyOCR | [Roboflow ANPR](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
+| **3** | **Helmet & Rider Safety** | `backend/safety_best.pt` | Two-Wheeler Safety & Helmet Detection Dataset | `helmet`, `nhelmet`, `head`, `rider` | Rider safety & helmet compliance detection | [Kaggle Helmet Dataset](https://www.kaggle.com/datasets/andrewmvd/helmet-detection) |
+| **4** | **Traffic Signal State** | `backend/traffic_light_best.pt` | Urban Intersection Traffic Signal Dataset | `red_light`, `yellow_light`, `green_light`, `off_light` | Real-time signal color tracking for red-light jumping | [Roboflow Signal Dataset](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
+| **5** | **Road Lane Boundary** | `backend/lane_best.pt` | TuSimple & Solid Road Markings Dataset | `solid_white_line`, `solid_yellow_line`, `dashed_line` | Solid line boundary detection & vehicle overlap | [TuSimple Dataset](https://github.com/TuSimple/tusimple-benchmark) |
+| **6** | **Wrong-Way Motion** | `backend/wrong_way_best.pt` | Sequential Traffic CCTV Trajectory Dataset | `vehicle_vector`, `reverse_flow` | Motion displacement tracking against lane direction | CCTV Trajectory Dataset |
+| **7** | **CCTV Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Real-world traffic MP4 (1080p, 30fps) | End-to-end inference testing & automated DB logging | Included in `datasets/` |
 
 ---
 
