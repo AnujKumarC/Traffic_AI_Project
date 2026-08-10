@@ -32,6 +32,15 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 
 ---
 
+## 📚 Documentation & Presentation
+
+Project documentation, presentation slides, and formal report are available in the [`docs/`](docs/) directory:
+
+- 📊 **[Project Presentation Slides (`.pptx`)](docs/nvidia%20internship%20ppt.pptx)**: Visual slide deck covering AI system architecture, deep learning models, ANPR workflow, and performance results.
+- 📄 **[Project Technical Report (`.docx`)](docs/nvidia%20internship%20report.docx)**: Detailed technical report detailing implementation, dataset overview, multi-pass detection pipeline, and benchmarks.
+
+---
+
 ## 🧠 AI Pipeline Architecture
 
 The system utilizes a multi-model architecture operating sequentially across incoming video frames:
@@ -81,20 +90,23 @@ flowchart TD
 
 ```
 Traffic_AI_Project/
+├── docs/
+│   ├── nvidia internship ppt.pptx     # Project presentation slides
+│   └── nvidia internship report.docx  # Detailed project technical report
 ├── backend/
-│   ├── main.py                  # FastAPI REST API & AI Inference Pipeline
-│   ├── requirements.txt         # Production Python dependencies
-│   ├── download_plate_model.py  # Helper to fetch/upgrade license plate weights
-│   ├── pipeline_test.py         # Standalone CLI verifier
-│   └── *.pt                     # Trained YOLOv8 model weights
+│   ├── main.py                   # FastAPI REST API & AI Inference Pipeline
+│   ├── requirements.txt          # Production Python dependencies
+│   ├── download_plate_model.py   # Helper to fetch/upgrade license plate weights
+│   ├── pipeline_test.py          # Standalone CLI verifier
+│   └── *.pt                      # Trained YOLOv8 model weights
 ├── frontend/
-│   ├── src/                     # React components, pages & services
-│   ├── package.json             # Frontend dependencies & scripts
-│   ├── vite.config.js           # Vite dev server & proxy settings
-│   └── .env.example             # Environment variable template
-├── .gitignore                   # Excludes binaries, temp files & virtualenvs
-├── render.yaml                  # Render Blueprint deployment config
-└── README.md                    # Project documentation
+│   ├── src/                      # React components, pages & services
+│   ├── package.json              # Frontend dependencies & scripts
+│   ├── vite.config.js            # Vite dev server & proxy settings
+│   └── .env.example              # Environment variable template
+├── .gitignore                    # Excludes binaries, temp files & virtualenvs
+├── render.yaml                   # Render Blueprint deployment config
+└── README.md                     # Project documentation
 ```
 
 ---
