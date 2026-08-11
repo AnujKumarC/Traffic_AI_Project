@@ -7,7 +7,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Render](https://img.shields.io/badge/Render-Deploy%20Ready-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 An end-to-end, production-grade **AI-Based Traffic Violation Detection and Automatic Number Plate Recognition (ANPR)** system. Built with **100% Roboflow Universe datasets in YOLOv8 PyTorch format**, trained on **Google Colab (Tesla T4 GPU)**, powered by a high-performance **FastAPI** backend, and featured with a responsive **React 19 + Vite + TailwindCSS** web dashboard.
@@ -25,7 +24,6 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 - [💻 Frontend Dashboard Views](#-frontend-dashboard-views)
 - [📁 Repository Structure](#-repository-structure)
 - [🚀 Quick Start (Local Setup)](#-quick-start-local-setup)
-- [🌐 Production Deployment (Render Blueprint)](#-production-deployment-render-blueprint)
 - [📡 REST API Reference](#-rest-api-reference)
 - [📄 License & Citation](#-license--citation)
 
@@ -47,7 +45,6 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
   - **Violations Ledger**: Paginated, searchable violation history with status management (*Pending*, *Paid*).
   - **ANPR Logs**: License plate search and vehicle history tracking across all monitored junctions.
   - **CSV Data Export**: One-click export of detection logs for enforcement and audit reporting.
-- ☁️ **Cloud & Deployment Ready**: Pre-configured with Render blueprint (`render.yaml`) and headless OpenCV support.
 
 ---
 
@@ -57,7 +54,6 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 | :--- | :--- | :--- |
 | **💻 Source Code (Backend)** | [`backend/main.py`](backend/main.py) | FastAPI REST Server, AI Inference Pipeline, SQLite DB Seeding |
 | **💻 Source Code (Frontend)** | [`frontend/src/`](frontend/src/) | React 19 + Vite Web Application (10 Pages & Components) |
-| **☁️ Deployment Blueprint** | [`render.yaml`](render.yaml) | Production Render blueprint for automated multi-service deployment |
 | **📊 Datasets Hub** | [`datasets/dataset_sources.json`](datasets/dataset_sources.json) | 100% Roboflow Universe datasets in YOLOv8 PyTorch format |
 | **🏷️ Class Schema** | [`datasets/classes.yaml`](datasets/classes.yaml) | Ultralytics YOLOv8 class mapping schema (18 classes across 6 stages) |
 | **🎥 Real-World Test Stream** | [`datasets/test_video.mp4`](datasets/test_video.mp4) | Urban intersection CCTV video stream for end-to-end verification |
@@ -225,7 +221,6 @@ Traffic_AI_Project/
 │   ├── vite.config.js            # Vite build server setup & API proxies
 │   └── .env.example              # Environment variables template
 ├── .gitignore                    # Git exclusion rules
-├── render.yaml                   # Render Blueprint multi-service deployment config
 └── README.md                     # Project master README documentation
 ```
 
@@ -300,26 +295,6 @@ cd Traffic_AI_Project
    npm run dev
    ```
    > 💡 The web application will launch at `http://localhost:5173`.
-
----
-
-## 🌐 Production Deployment (Render Blueprint)
-
-This repository includes a [`render.yaml`](render.yaml) Blueprint file configured for zero-downtime deployment on [Render](https://render.com).
-
-### Deployment Steps:
-
-1. Push your repository code to GitHub:
-   ```bash
-   git push origin main
-   ```
-2. Log into the [Render Dashboard](https://dashboard.render.com/).
-3. Click **New +** → **Blueprint**.
-4. Connect your **`Traffic_AI_Project`** repository.
-5. Render automatically creates two web services:
-   - **`traffic-ai-backend`**: FastAPI Python Web Service (`uvicorn backend.main:app --host 0.0.0.0 --port $PORT`).
-   - **`traffic-ai-frontend`**: React Vite Static Site (`npm run build`, serving `./frontend/dist`).
-6. Set the frontend environment variable `VITE_API_BASE_URL` to your backend URL (e.g., `https://traffic-ai-backend.onrender.com`).
 
 ---
 
