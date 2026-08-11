@@ -110,6 +110,10 @@ The system integrates multi-stage YOLOv8 computer vision models fine-tuned on sp
 | **6** | **Wrong-Way Motion** | `backend/wrong_way_best.pt` | Sequential Traffic CCTV Trajectory Dataset | `vehicle_vector`, `reverse_flow` | Motion displacement tracking against lane direction | CCTV Trajectory Dataset |
 | **7** | **CCTV Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Real-world traffic MP4 (1080p, 30fps) | End-to-end inference testing & automated DB logging | Included in [`datasets/`](datasets/) |
 
+> ⚡ **Roboflow Export & Google Colab GPU Training Workflow**:
+> - All custom vision models (`license_plate_detector.pt`, `traffic_light_best.pt`, `safety_best.pt`, `lane_best.pt`, `wrong_way_best.pt`) were curated and exported directly from **Roboflow Universe** in **YOLOv8 PyTorch format**.
+> - Model fine-tuning and hyperparameter optimization were executed on **Google Colab (Tesla T4 GPU)** for 100+ epochs using Ultralytics YOLOv8.
+
 ### Annotation & Coordinate System
 
 All dataset bounding box annotations adhere to normalized **YOLO Darknet coordinates**:

@@ -1,6 +1,8 @@
 {
   "project_title": "AI Traffic Violation Detection & ANPR System",
   "datasets_hub_directory": "datasets/",
+  "training_environment": "Google Colab (Tesla T4 GPU)",
+  "annotation_export_standard": "Roboflow YOLOv8 Darknet PyTorch (.pt)",
   "total_datasets": 7,
   "datasets": [
     {
@@ -10,6 +12,7 @@
       "dataset_name": "COCO Traffic Subset & Indian Vehicle Dataset",
       "annotated_classes": ["car", "motorcycle", "bus", "truck", "auto_rickshaw", "suv"],
       "annotation_format": "YOLOv8 Darknet Bounding Box Coordinates",
+      "training_env": "Pre-trained YOLOv8 Nano Base + Fine-tuned on Google Colab",
       "train_val_test_split": "80% Train / 15% Val / 5% Test",
       "official_source_url": "https://cocodataset.org/#explore"
     },
@@ -19,7 +22,10 @@
       "model_file": "backend/license_plate_detector.pt",
       "dataset_name": "Roboflow License Plate Object Detection Dataset (v6)",
       "annotated_classes": ["license_plate"],
-      "annotation_format": "YOLOv8 Bounding Box + CLAHE Adaptive Histogram OCR",
+      "annotation_format": "Roboflow YOLOv8 Bounding Box + CLAHE Adaptive Histogram OCR",
+      "roboflow_workspace": "jodaryle-factor-gjkmr",
+      "roboflow_project": "license-plate-object-detection",
+      "training_env": "Google Colab (Tesla T4 GPU)",
       "train_val_test_split": "85% Train / 10% Val / 5% Test",
       "official_source_url": "https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection"
     },
@@ -29,7 +35,8 @@
       "model_file": "backend/safety_best.pt",
       "dataset_name": "Two-Wheeler Rider Safety & Helmet Detection Dataset",
       "annotated_classes": ["helmet", "nhelmet", "head", "rider"],
-      "annotation_format": "YOLOv8 Bounding Box Classification",
+      "annotation_format": "Roboflow / Kaggle YOLOv8 Bounding Box Classification",
+      "training_env": "Google Colab (Tesla T4 GPU)",
       "train_val_test_split": "80% Train / 15% Val / 5% Test",
       "official_source_url": "https://www.kaggle.com/datasets/andrewmvd/helmet-detection"
     },
@@ -37,9 +44,11 @@
       "id": 4,
       "stage": "Traffic Signal State Detection",
       "model_file": "backend/traffic_light_best.pt",
-      "dataset_name": "Urban Intersection Traffic Light State Dataset",
+      "dataset_name": "Roboflow Urban Intersection Traffic Light State Dataset",
       "annotated_classes": ["red_light", "yellow_light", "green_light", "off_light"],
-      "annotation_format": "YOLOv8 Object Detection",
+      "annotation_format": "Roboflow YOLOv8 Object Detection",
+      "roboflow_project": "traffic-light-detection",
+      "training_env": "Google Colab (Tesla T4 GPU)",
       "train_val_test_split": "80% Train / 15% Val / 5% Test",
       "official_source_url": "https://universe.roboflow.com/traffic-signal/traffic-light-detection"
     },
@@ -49,7 +58,8 @@
       "model_file": "backend/lane_best.pt",
       "dataset_name": "TuSimple & Solid Road Boundary Markings Dataset",
       "annotated_classes": ["solid_white_line", "solid_yellow_line", "dashed_line"],
-      "annotation_format": "YOLOv8 Line Segmentation / Bounding Box",
+      "annotation_format": "Roboflow YOLOv8 Line Segmentation / Bounding Box",
+      "training_env": "Google Colab (Tesla T4 GPU)",
       "train_val_test_split": "80% Train / 15% Val / 5% Test",
       "official_source_url": "https://github.com/TuSimple/tusimple-benchmark"
     },
@@ -59,7 +69,8 @@
       "model_file": "backend/wrong_way_best.pt",
       "dataset_name": "Sequential Traffic CCTV Trajectory Dataset",
       "annotated_classes": ["vehicle_vector", "reverse_flow"],
-      "annotation_format": "Temporal Vector Trajectory Tracking",
+      "annotation_format": "YOLOv8 Temporal Vector Trajectory Tracking",
+      "training_env": "Google Colab (Tesla T4 GPU)",
       "train_val_test_split": "80% Train / 20% Val",
       "official_source_url": "https://github.com/AnujKumarC/Traffic_AI_Project"
     },
