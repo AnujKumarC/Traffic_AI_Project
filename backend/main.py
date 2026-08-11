@@ -288,9 +288,9 @@ SAFETY_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'safety_best.pt')
 safety_model = YOLO(SAFETY_MODEL_PATH) if os.path.exists(SAFETY_MODEL_PATH) else None
 print(f"[Stage 1e] Safety/Helmet model: {'loaded' if safety_model else 'not found'}.")
 
-PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'best.pt')
+PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'license_plate_detector.pt')
 if not os.path.exists(PLATE_MODEL_PATH):
-    PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'license_plate_detector.pt')
+    PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'best.pt')
 plate_model = YOLO(PLATE_MODEL_PATH) if os.path.exists(PLATE_MODEL_PATH) else None
 print(f"[Stage 2] Plate model: {'loaded from ' + os.path.basename(PLATE_MODEL_PATH) if plate_model else 'not found'}.")
 
