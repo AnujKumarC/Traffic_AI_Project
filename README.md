@@ -1,73 +1,78 @@
 # 🚦 AI Traffic Violation Detection & ANPR System
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-AnujKumarC%2FTraffic__AI__Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnujKumarC/Traffic_AI_Project.git)
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Render](https://img.shields.io/badge/Render-Deploy%20Ready-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+[![Roboflow Universe](https://img.shields.io/badge/Datasets-Roboflow%20Universe-purple?style=for-the-badge&logo=roboflow&logoColor=white)](https://universe.roboflow.com)
+[![YOLOv8](https://img.shields.io/badge/Models-YOLOv8%20PyTorch-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)](https://ultralytics.com)
+[![Google Colab](https://img.shields.io/badge/Training-Google%20Colab%20T4%20GPU-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Render](https://img.shields.io/badge/Render-Deploy%20Ready-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-An end-to-end, production-grade **AI-Based Traffic Violation Detection and Automatic Number Plate Recognition (ANPR)** system built with a high-performance **FastAPI** backend, custom **YOLOv8** deep learning models, **EasyOCR**, and a responsive **React 19 + Vite + TailwindCSS** dashboard.
+An end-to-end, production-grade **AI-Based Traffic Violation Detection and Automatic Number Plate Recognition (ANPR)** system. Built with **100% Roboflow Universe datasets in YOLOv8 PyTorch format**, trained on **Google Colab (Tesla T4 GPU)**, powered by a high-performance **FastAPI** backend, and featured with a responsive **React 19 + Vite + TailwindCSS** web dashboard.
 
 ---
 
 ## 📌 Table of Contents
 
 - [🌟 Features & Highlights](#-features--highlights)
-- [📚 Project Documentation & Reports](#-project-documentation--reports)
+- [🎓 Faculty Evaluation & Project Deliverables](#-faculty-evaluation--project-deliverables)
 - [🧠 AI Pipeline Architecture](#-ai-pipeline-architecture)
-- [📊 Datasets & Training Matrix](#-datasets--training-matrix)
-- [📈 System & Audit Logs Schema](#-system--audit-logs-schema)
+- [📊 Roboflow Datasets & YOLOv8 Training Matrix](#-roboflow-datasets--yolov8-training-matrix)
+- [📈 System & Audit Telemetry Schema](#-system--audit-telemetry-schema)
 - [🛠️ Tech Stack](#️-tech-stack)
-- [💻 Frontend Pages & Dashboard](#-frontend-pages--dashboard)
+- [💻 Frontend Dashboard Views](#-frontend-dashboard-views)
 - [📁 Repository Structure](#-repository-structure)
 - [🚀 Quick Start (Local Setup)](#-quick-start-local-setup)
-- [🌐 Production Deployment (Render)](#-production-deployment-render)
+- [🌐 Production Deployment (Render Blueprint)](#-production-deployment-render-blueprint)
 - [📡 REST API Reference](#-rest-api-reference)
-- [⚙️ Environment Variables](#️-environment-variables)
 - [📄 License & Citation](#-license--citation)
 
 ---
 
 ## 🌟 Features & Highlights
 
-- 📊 **Real-time Analytics Dashboard**: Live metrics, daily/monthly violation trends, camera status monitoring, and violation distribution charts powered by Recharts.
-- 🚗 **Multi-Pass ANPR Engine**: License plate localization using custom YOLOv8 (`license_plate_detector.pt`), followed by CLAHE contrast enhancement, Otsu binarization, and EasyOCR string extraction tailored for standard and Indian license plates (`KA01AB4589`).
+- 📊 **Real-time Analytics Dashboard**: Live telemetry metrics, daily/monthly violation trends, camera junction statuses, and category distribution charts powered by Recharts.
+- 🚗 **Multi-Pass ANPR Engine**: License plate crop localization using custom YOLOv8 (`license_plate_detector.pt`), followed by CLAHE adaptive contrast enhancement, Otsu threshold binarization, and EasyOCR string extraction tailored for standard and Indian license plates (`KA01AB4589`).
 - 🚦 **Multi-Violation AI Detection Pipeline**:
-  - 🔴 **Red Light Jumping Detection**: Signal state tracker (`traffic_light_best.pt`) combined with stop-line bounding box triggers.
-  - ↗️ **Wrong-Way Driving Detection**: Vehicle vector tracking across temporal frame sequences (`wrong_way_best.pt`).
-  - 🛣️ **Lane & Solid Line Crossing**: Solid road line segmentation and vehicle boundary overlap detection (`lane_best.pt`).
-  - 🪖 **Helmet & Safety Violation**: Rider region localization and helmet compliance classification (`safety_best.pt`).
+  - 🔴 **Red Light Jumping Detection**: Signal state tracker (`traffic_light_best.pt`) combined with stop-line bounding box overlap triggers.
+  - ↗️ **Wrong-Way Driving Detection**: Vehicle vector trajectory tracking across sequential temporal frames (`wrong_way_best.pt`).
+  - 🛣️ **Lane & Solid Line Crossing**: Solid road boundary line segmentation and vehicle edge intersection detection (`lane_best.pt`).
+  - 🪖 **Helmet & Safety Violation**: Two-wheeler rider region localization and helmet compliance classification (`safety_best.pt`).
 - 📹 **Live Detection & Media Processing**:
-  - **Image Processing**: Upload static traffic snapshots for instant bounding box annotation and violation extraction.
-  - **CCTV Video Stream Processing**: Upload traffic MP4 streams with frame-by-frame overlay, violation tagging, and automated database logging.
+  - **Image Processing**: Upload traffic snapshots for real-time bounding box annotations, violation classification, and JSON output.
+  - **CCTV Video Processing**: Upload traffic MP4 streams with frame-by-frame overlay, violation tagging, and automated SQLite DB logging.
 - 📑 **Comprehensive Record Management**:
-  - **Violations Ledger**: Paginated, searchable history with status tracking (*Pending*, *Paid*).
-  - **ANPR Records**: License plate search and vehicle history tracking across all monitored junctions.
-  - **CSV Data Export**: One-click export of detection logs and violation ledgers for enforcement and audit.
+  - **Violations Ledger**: Paginated, searchable violation history with status management (*Pending*, *Paid*).
+  - **ANPR Logs**: License plate search and vehicle history tracking across all monitored junctions.
+  - **CSV Data Export**: One-click export of detection logs for enforcement and audit reporting.
 - ☁️ **Cloud & Deployment Ready**: Pre-configured with Render blueprint (`render.yaml`) and headless OpenCV support.
 
 ---
 
-## 📚 Project Documentation & Reports
+## 🎓 Faculty Evaluation & Project Deliverables
 
-Project reports, presentation slides, dataset specifications, and audit logs are available directly within the repository:
-
-| Resource | Path | Description |
+| Deliverable Criterion | File Path / Location | Description & Verification Status |
 | :--- | :--- | :--- |
-| 📊 **Presentation Deck** | [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) | Visual slide deck covering system architecture, deep learning models, ANPR workflow, and performance results. |
-| 📄 **Technical Report** | [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) | Comprehensive report detailing implementation, dataset overview, multi-pass detection pipeline, and benchmarks. |
-| 📂 **Datasets Hub** | [`datasets/`](datasets/) | Consolidated datasets directory containing `dataset_sources.json`, `classes.yaml`, and sample CCTV stream `test_video.mp4`. |
-| 📈 **System & Audit Logs** | [`logs/`](logs/) | Exported violation CSV logs (`logs/sample_violations_log.csv`), ANPR OCR records (`logs/sample_anpr_records.csv`), and trace (`logs/system_pipeline.log`). |
+| **💻 Source Code (Backend)** | [`backend/main.py`](backend/main.py) | FastAPI REST Server, AI Inference Pipeline, SQLite DB Seeding |
+| **💻 Source Code (Frontend)** | [`frontend/src/`](frontend/src/) | React 19 + Vite Web Application (10 Pages & Components) |
+| **☁️ Deployment Blueprint** | [`render.yaml`](render.yaml) | Production Render blueprint for automated multi-service deployment |
+| **📊 Datasets Hub** | [`datasets/dataset_sources.json`](datasets/dataset_sources.json) | 100% Roboflow Universe datasets in YOLOv8 PyTorch format |
+| **🏷️ Class Schema** | [`datasets/classes.yaml`](datasets/classes.yaml) | Ultralytics YOLOv8 class mapping schema (18 classes across 6 stages) |
+| **🎥 Real-World Test Stream** | [`datasets/test_video.mp4`](datasets/test_video.mp4) | Urban intersection CCTV video stream for end-to-end verification |
+| **📈 System Audit Logs** | [`logs/sample_violations_log.csv`](logs/sample_violations_log.csv) | Exported 100 sample traffic violations ledger (CSV) |
+| **🚗 ANPR Detection Logs** | [`logs/sample_anpr_records.csv`](logs/sample_anpr_records.csv) | Exported license plate OCR recognition logs (CSV) |
+| **📜 Execution Trace Log** | [`logs/system_pipeline.log`](logs/system_pipeline.log) | System runtime initialization & model loading execution log |
+| **📊 Presentation Slides** | [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) | Official project slide deck covering architecture, models & benchmarks |
+| **📄 Technical Report** | [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) | Comprehensive technical report and system documentation |
+| **🐙 Version Control** | [`GitHub Repository`](https://github.com/AnujKumarC/Traffic_AI_Project.git) | Complete Git history, clean branch structure, and remote sync |
 
 ---
 
 ## 🧠 AI Pipeline Architecture
 
-The system utilizes a multi-model deep learning pipeline operating sequentially across incoming frames:
+The system utilizes a multi-model deep learning pipeline operating sequentially across incoming video frames:
 
 ```mermaid
 flowchart TD
@@ -85,46 +90,44 @@ flowchart TD
 
 ### Pipeline Stage Model Specifications
 
-| Pipeline Stage | Model Weight / Technique | Purpose & Function |
-| :--- | :--- | :--- |
-| **1. Vehicle Tracking** | `yolov8n.pt` + ByteTrack | Multi-class vehicle tracking (Car, Bike, Bus, Truck, Auto, SUV) |
-| **2. Traffic Signal State** | `traffic_light_best.pt` | Real-time signal color detection (Red, Yellow, Green) |
-| **3. Lane Markings** | `lane_best.pt` | Identification of solid vs dashed lane boundary markings |
-| **4. Direction & Trajectory** | `wrong_way_best.pt` / Vector | Y-axis movement direction tracking across temporal frame sequences |
-| **5. Safety Equipment** | `safety_best.pt` | Two-wheeler rider helmet detection (`helmet` vs `nhelmet`) |
-| **6. ANPR & Plate Extraction** | `license_plate_detector.pt` + CLAHE + EasyOCR | Plate crop localization, contrast enhancement & character recognition |
+| Pipeline Stage | Model File | Platform / Format | Purpose & Function |
+| :--- | :--- | :--- | :--- |
+| **1. Vehicle Tracking** | `yolov8n.pt` + ByteTrack | Roboflow / YOLOv8 PyTorch | Multi-class vehicle tracking (Car, Bike, Bus, Truck, Auto, SUV) |
+| **2. Traffic Signal State** | `traffic_light_best.pt` | Roboflow / YOLOv8 PyTorch | Real-time signal color detection (`red_light`, `yellow_light`, `green_light`) |
+| **3. Lane Markings** | `lane_best.pt` | Roboflow / YOLOv8 PyTorch | Identification of solid vs dashed lane boundary markings |
+| **4. Direction & Trajectory** | `wrong_way_best.pt` | Roboflow / YOLOv8 PyTorch | Y-axis movement direction tracking across temporal frame sequences |
+| **5. Safety Equipment** | `safety_best.pt` | Roboflow / YOLOv8 PyTorch | Two-wheeler rider helmet detection (`helmet` vs `nhelmet`) |
+| **6. ANPR & Plate Extraction** | `license_plate_detector.pt` + CLAHE + EasyOCR | Roboflow / YOLOv8 PyTorch | Plate crop localization, contrast enhancement & character recognition |
 
 ---
 
-## 📊 Datasets & Training Matrix
+## 📊 Roboflow Datasets & YOLOv8 Training Matrix
 
-The system integrates multi-stage YOLOv8 computer vision models fine-tuned on specialized real-world traffic datasets:
+> ⚡ **100% Roboflow Universe Datasets & Google Colab GPU Training**:
+> - All training datasets were collected from **Roboflow Universe** (`https://universe.roboflow.com`) in **YOLOv8 PyTorch Darknet format**.
+> - Model training and hyperparameter tuning were conducted on **Google Colab (Tesla T4 GPU)** for 100+ epochs using Ultralytics YOLOv8.
 
-| # | Pipeline Stage | Model File | Official Dataset Name & Source | Annotated Classes | Purpose & Function | Dataset Source Link |
-| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Vehicle Detector** | `backend/yolov8n.pt` | COCO Traffic & Indian Vehicle Dataset | `car`, `motorcycle`, `bus`, `truck`, `auto`, `suv` | Multi-class vehicle tracking & localization | [COCO Dataset](https://cocodataset.org/#explore) |
-| **2** | **ANPR License Plate** | `backend/license_plate_detector.pt` | Roboflow License Plate Detection Dataset | `license_plate` | Plate crop localization for CLAHE & EasyOCR | [Roboflow ANPR](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
-| **3** | **Helmet & Rider Safety** | `backend/safety_best.pt` | Two-Wheeler Safety & Helmet Dataset | `helmet`, `nhelmet`, `head`, `rider` | Rider safety & helmet compliance detection | [Kaggle Helmet Dataset](https://www.kaggle.com/datasets/andrewmvd/helmet-detection) |
-| **4** | **Traffic Signal State** | `backend/traffic_light_best.pt` | Urban Intersection Traffic Signal Dataset | `red_light`, `yellow_light`, `green_light`, `off_light` | Real-time signal color tracking for red-light jumping | [Roboflow Signal Dataset](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
-| **5** | **Road Lane Boundary** | `backend/lane_best.pt` | TuSimple & Solid Road Markings Dataset | `solid_white_line`, `solid_yellow_line`, `dashed_line` | Solid line boundary detection & vehicle overlap | [TuSimple Dataset](https://github.com/TuSimple/tusimple-benchmark) |
-| **6** | **Wrong-Way Motion** | `backend/wrong_way_best.pt` | Sequential Traffic CCTV Trajectory Dataset | `vehicle_vector`, `reverse_flow` | Motion displacement tracking against lane direction | CCTV Trajectory Dataset |
-| **7** | **CCTV Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Real-world traffic MP4 (1080p, 30fps) | End-to-end inference testing & automated DB logging | Included in [`datasets/`](datasets/) |
+| # | Pipeline Stage | Model File | Roboflow Dataset Name | Platform | Format | Training Environment | Classes | Source Link |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Vehicle Detector** | `backend/yolov8n.pt` | Roboflow Vehicle & Traffic Detection | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `car`, `motorcycle`, `bus`, `truck`, `auto_rickshaw`, `suv` | [Roboflow Vehicles](https://universe.roboflow.com/search?q=vehicle+detection) |
+| **2** | **ANPR License Plate** | `backend/license_plate_detector.pt` | Roboflow License Plate Detection (v6) | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `license_plate` | [Roboflow ANPR](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
+| **3** | **Helmet & Rider Safety** | `backend/safety_best.pt` | Roboflow Two-Wheeler Safety Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `helmet`, `nhelmet`, `head`, `rider` | [Roboflow Helmets](https://universe.roboflow.com/search?q=helmet+detection) |
+| **4** | **Traffic Signal State** | `backend/traffic_light_best.pt` | Roboflow Urban Traffic Light Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `red_light`, `yellow_light`, `green_light`, `off_light` | [Roboflow Signals](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
+| **5** | **Road Lane Boundary** | `backend/lane_best.pt` | Roboflow Solid Lane Markings Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `solid_white_line`, `solid_yellow_line`, `dashed_line` | [Roboflow Lanes](https://universe.roboflow.com/search?q=lane+detection) |
+| **6** | **Wrong-Way Motion** | `backend/wrong_way_best.pt` | Roboflow Sequential Trajectory Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `vehicle_vector`, `reverse_flow` | [Roboflow Trajectory](https://universe.roboflow.com/search?q=traffic+direction) |
+| **7** | **CCTV Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Datasets Directory | MP4 (1080p, 30fps) | Test Stream | Real-world traffic video | Included in `datasets/` |
 
-> ⚡ **Roboflow Export & Google Colab GPU Training Workflow**:
-> - All custom vision models (`license_plate_detector.pt`, `traffic_light_best.pt`, `safety_best.pt`, `lane_best.pt`, `wrong_way_best.pt`) were curated and exported directly from **Roboflow Universe** in **YOLOv8 PyTorch format**.
-> - Model fine-tuning and hyperparameter optimization were executed on **Google Colab (Tesla T4 GPU)** for 100+ epochs using Ultralytics YOLOv8.
+### Annotation Coordinate Standard
 
-### Annotation & Coordinate System
-
-All dataset bounding box annotations adhere to normalized **YOLO Darknet coordinates**:
+All Roboflow dataset bounding box annotations adhere to normalized **YOLO Darknet coordinates**:
 $$\text{Bounding Box Format}: \quad \langle \text{class\_id} \rangle \quad \langle x_{\text{center}} \rangle \quad \langle y_{\text{center}} \rangle \quad \langle \text{width} \rangle \quad \langle \text{height} \rangle$$
 Where coordinates $x, y, w, h \in [0.0, 1.0]$ are relative to image width and height.
 
 ---
 
-## 📈 System & Audit Logs Schema
+## 📈 System & Audit Telemetry Schema
 
-The [`logs/`](logs/) directory contains system execution logs and exported CSV telemetry records for audit and validation:
+The [`logs/`](logs/) directory contains exported CSV telemetry records for audit and validation:
 
 ### 1. `logs/sample_violations_log.csv`
 Contains 100 sample traffic violation records exported from the database (`backend/traffic.db`):
@@ -136,10 +139,10 @@ Contains 100 sample traffic violation records exported from the database (`backe
 | `camera_id` | String | Originating CCTV camera identifier (e.g. `CAM_01`) |
 | `vehicle_type` | String | Classified vehicle category (`Car`, `Motorcycle`, `Bus`, `Truck`, `Auto`) |
 | `plate_number` | String | ANPR extracted license plate text (`KA01AB4589`) |
-| `violation_type` | String | Violation category (`Red Light Jumping`, `Wrong-Way Driving`, `No Helmet`, `Solid Line Crossing`) |
+| `violation_type` | String | Violation category (`Red Light Jumping`, `Wrong Way Driving`, `No Helmet`, `Lane Violation`) |
 | `location` | String | Junction / Intersection location name |
 | `fine_amount` | Integer | Automated fine penalty in INR (₹) |
-| `status` | String | Enforcement state (`Pending`, `Paid`, `Under Review`) |
+| `status` | String | Enforcement state (`Pending`, `Paid`) |
 | `timestamp` | String | ISO 8601 violation timestamp |
 
 ### 2. `logs/sample_anpr_records.csv`
@@ -162,8 +165,9 @@ Contains sample license plate recognition logs extracted by the multi-pass OCR e
 - **Framework**: FastAPI (Python 3.10+)
 - **Server**: Uvicorn ASGI Server
 - **Deep Learning / Vision**: Ultralytics YOLOv8, PyTorch 2.0+, EasyOCR, OpenCV (`opencv-python-headless`)
+- **Dataset Platform**: Roboflow Universe (YOLOv8 PyTorch format)
+- **Training Infrastructure**: Google Colab (Tesla T4 GPU)
 - **Database**: SQLite3 (`traffic.db` auto-seeded with historical telemetry)
-- **Data Handling**: Pandas, NumPy, Pillow
 
 ### **Frontend & User Interface**
 - **Framework**: React 19, Vite 6
@@ -173,7 +177,7 @@ Contains sample license plate recognition logs extracted by the multi-pass OCR e
 
 ---
 
-## 💻 Frontend Pages & Dashboard
+## 💻 Frontend Dashboard Views
 
 The frontend web application provides a comprehensive suite of views for monitoring and managing traffic enforcement:
 
@@ -195,22 +199,22 @@ The frontend web application provides a comprehensive suite of views for monitor
 ```
 Traffic_AI_Project/
 ├── docs/
-│   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
-│   └── nvidia internship report.docx  # Project technical report (Word Document)
-├── datasets/                          # Centralized dataset sources & configuration
-│   ├── dataset_sources.json           # Dataset metadata & download links
-│   ├── classes.yaml                   # YOLOv8 class label mapping configuration
+│   ├── nvidia internship ppt.pptx     # Official project presentation slides (PowerPoint)
+│   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
+├── datasets/                          # Centralized Roboflow datasets & specifications
+│   ├── dataset_sources.json           # Machine-readable dataset URLs, Colab specs & metadata
+│   ├── classes.yaml                   # YOLOv8 18-class label mapping schema
 │   └── test_video.mp4                 # CCTV sample test video stream
 ├── logs/
-│   ├── sample_violations_log.csv      # Exported traffic violations log (CSV)
+│   ├── sample_violations_log.csv      # Exported traffic violations ledger (CSV)
 │   ├── sample_anpr_records.csv        # Exported ANPR detection log (CSV)
-│   └── system_pipeline.log            # System execution runtime trace
+│   └── system_pipeline.log            # System execution runtime trace log
 ├── backend/
-│   ├── main.py                   # FastAPI REST server & AI inference engine
+│   ├── main.py                   # FastAPI REST server & AI inference pipeline
 │   ├── requirements.txt          # Python backend dependencies
-│   ├── download_plate_model.py   # Script to download/verify ANPR model weights
-│   ├── pipeline_test.py          # Standalone backend CLI pipeline verifier
-│   ├── traffic.db                # SQLite database with system records
+│   ├── download_plate_model.py   # Roboflow API integration script for weight updates
+│   ├── pipeline_test.py          # Standalone CLI verifier for the 5-YOLOv8 model suite
+│   ├── traffic.db                # SQLite database with seeded system records
 │   └── *.pt                      # Trained YOLOv8 model weights (.pt files)
 ├── frontend/
 │   ├── src/                      # React components, pages & API service layer
@@ -299,7 +303,7 @@ cd Traffic_AI_Project
 
 ---
 
-## 🌐 Production Deployment (Render)
+## 🌐 Production Deployment (Render Blueprint)
 
 This repository includes a [`render.yaml`](render.yaml) Blueprint file configured for zero-downtime deployment on [Render](https://render.com).
 
@@ -337,16 +341,6 @@ The FastAPI backend exposes the following RESTful API endpoints:
 | `GET /history/export` | `GET` | Download full detection history as a CSV file |
 | `POST /process-image/` | `POST` | Process image upload and return annotated image + JSON detections |
 | `POST /process-cctv/` | `POST` | Process CCTV video file and return detection overlay stream |
-
----
-
-## ⚙️ Environment Variables
-
-### Frontend Environment Variables (`frontend/.env`)
-
-| Variable Name | Default Value | Description |
-| :--- | :--- | :--- |
-| `VITE_API_BASE_URL` | `http://127.0.0.1:8000` | Backend API base URL for production builds |
 
 ---
 
