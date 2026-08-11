@@ -16,7 +16,6 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 ## 📌 Table of Contents
 
 - [🌟 Features & Highlights](#-features--highlights)
-- [🎓 Faculty Evaluation & Project Deliverables](#-faculty-evaluation--project-deliverables)
 - [🧠 AI Pipeline Architecture](#-ai-pipeline-architecture)
 - [📊 Roboflow Datasets & YOLOv8 Training Matrix](#-roboflow-datasets--yolov8-training-matrix)
 - [📈 System & Audit Telemetry Schema](#-system--audit-telemetry-schema)
@@ -45,24 +44,6 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
   - **Violations Ledger**: Paginated, searchable violation history with status management (*Pending*, *Paid*).
   - **ANPR Logs**: License plate search and vehicle history tracking across all monitored junctions.
   - **CSV Data Export**: One-click export of detection logs for enforcement and audit reporting.
-
----
-
-## 🎓 Faculty Evaluation & Project Deliverables
-
-| Deliverable Criterion | File Path / Location | Description & Verification Status |
-| :--- | :--- | :--- |
-| **💻 Source Code (Backend)** | [`backend/main.py`](backend/main.py) | FastAPI REST Server, AI Inference Pipeline, SQLite DB Seeding |
-| **💻 Source Code (Frontend)** | [`frontend/src/`](frontend/src/) | React 19 + Vite Web Application (10 Pages & Components) |
-| **📊 Datasets Hub** | [`datasets/dataset_sources.json`](datasets/dataset_sources.json) | 100% Roboflow Universe datasets in YOLOv8 PyTorch format |
-| **🏷️ Class Schema** | [`datasets/classes.yaml`](datasets/classes.yaml) | Ultralytics YOLOv8 class mapping schema (18 classes across 6 stages) |
-| **🎥 Real-World Test Stream** | [`datasets/test_video.mp4`](datasets/test_video.mp4) | Urban intersection CCTV video stream for end-to-end verification |
-| **📈 System Audit Logs** | [`logs/sample_violations_log.csv`](logs/sample_violations_log.csv) | Exported 100 sample traffic violations ledger (CSV) |
-| **🚗 ANPR Detection Logs** | [`logs/sample_anpr_records.csv`](logs/sample_anpr_records.csv) | Exported license plate OCR recognition logs (CSV) |
-| **📜 Execution Trace Log** | [`logs/system_pipeline.log`](logs/system_pipeline.log) | System runtime initialization & model loading execution log |
-| **📊 Presentation Slides** | [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) | Official project slide deck covering architecture, models & benchmarks |
-| **📄 Technical Report** | [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) | Comprehensive technical report and system documentation |
-| **🐙 Version Control** | [`GitHub Repository`](https://github.com/AnujKumarC/Traffic_AI_Project.git) | Complete Git history, clean branch structure, and remote sync |
 
 ---
 
@@ -195,7 +176,7 @@ The frontend web application provides a comprehensive suite of views for monitor
 ```
 Traffic_AI_Project/
 ├── docs/
-│   ├── nvidia internship ppt.pptx     # Official project presentation slides (PowerPoint)
+│   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
 │   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
 ├── datasets/                          # Centralized Roboflow datasets & specifications
 │   ├── dataset_sources.json           # Machine-readable dataset URLs, Colab specs & metadata
