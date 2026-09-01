@@ -180,7 +180,7 @@ All project documentation, internship reports, presentation decks, and activity 
 
 - 📝 **Technical Report**: [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) – Comprehensive technical report covering system design, AI model architectures, multi-pass ANPR implementation, and performance metrics.
 - 📊 **Presentation Deck**: [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) – Project presentation slides summarizing project milestones, pipeline flowchart, and dataset breakdowns.
-- 📅 **Daily Logs**: [`docs/Daily logs.pdf`](docs/Daily%20logs.pdf) – Detailed day-by-day internship development log tracking features implemented, dataset training runs, and backend/frontend updates.
+- 📅 **Daily Logs**: [`logs/Daily logs.pdf`](logs/Daily%20logs.pdf) – Detailed day-by-day internship development log tracking features implemented, dataset training runs, and backend/frontend updates.
 
 ---
 
@@ -189,7 +189,6 @@ All project documentation, internship reports, presentation decks, and activity 
 ```
 Traffic_AI_Project/
 ├── docs/
-│   ├── Daily logs.pdf                 # Daily internship activity logs & progress tracker (PDF)
 │   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
 │   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
 ├── models/                            # Trained YOLOv8 PyTorch AI model weight files (.pt)
@@ -204,9 +203,9 @@ Traffic_AI_Project/
 │   ├── classes.yaml                   # YOLOv8 18-class label mapping schema
 │   └── test_video.mp4                 # CCTV sample test video stream
 ├── logs/
+│   ├── Daily logs.pdf                 # Daily internship activity logs & progress tracker (PDF)
 │   ├── sample_violations_log.csv      # Exported traffic violations ledger (CSV)
-│   ├── sample_anpr_records.csv        # Exported ANPR detection log (CSV)
-│   └── system_pipeline.log            # System execution runtime trace log
+│   └── sample_anpr_records.csv        # Exported ANPR detection log (CSV)
 ├── backend/
 │   ├── main.py                   # FastAPI REST server & AI inference pipeline
 │   ├── requirements.txt          # Python backend dependencies
