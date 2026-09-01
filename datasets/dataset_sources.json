@@ -9,7 +9,7 @@
     {
       "id": 1,
       "stage": "Vehicle Tracking & Multi-Class Detection",
-      "model_file": "backend/yolov8n.pt",
+      "model_file": "models/yolov8n.pt",
       "dataset_name": "Roboflow Vehicle & Traffic Multi-Class Object Detection Dataset",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["car", "motorcycle", "bus", "truck", "auto_rickshaw", "suv"],
@@ -21,7 +21,7 @@
     {
       "id": 2,
       "stage": "Automatic Number Plate Recognition (ANPR)",
-      "model_file": "backend/license_plate_detector.pt",
+      "model_file": "models/license_plate_detector.pt",
       "dataset_name": "Roboflow License Plate Object Detection Dataset (v6)",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["license_plate"],
@@ -35,7 +35,7 @@
     {
       "id": 3,
       "stage": "Rider Safety & Helmet Compliance",
-      "model_file": "backend/safety_best.pt",
+      "model_file": "models/safety_best.pt",
       "dataset_name": "Roboflow Two-Wheeler Rider Safety & Helmet Detection Dataset",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["helmet", "nhelmet", "head", "rider"],
@@ -47,7 +47,7 @@
     {
       "id": 4,
       "stage": "Traffic Signal State Detection",
-      "model_file": "backend/traffic_light_best.pt",
+      "model_file": "models/traffic_light_best.pt",
       "dataset_name": "Roboflow Urban Intersection Traffic Light State Dataset",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["red_light", "yellow_light", "green_light", "off_light"],
@@ -60,7 +60,7 @@
     {
       "id": 5,
       "stage": "Road Lane & Boundary Markings",
-      "model_file": "backend/lane_best.pt",
+      "model_file": "models/lane_best.pt",
       "dataset_name": "Roboflow Road Boundary & Solid Lane Markings Dataset",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["solid_white_line", "solid_yellow_line", "dashed_line"],
@@ -72,7 +72,7 @@
     {
       "id": 6,
       "stage": "Wrong-Way Motion Trajectory Analysis",
-      "model_file": "backend/wrong_way_best.pt",
+      "model_file": "models/wrong_way_best.pt",
       "dataset_name": "Roboflow Sequential Traffic CCTV Trajectory Dataset",
       "dataset_platform": "Roboflow Universe",
       "annotated_classes": ["vehicle_vector", "reverse_flow"],

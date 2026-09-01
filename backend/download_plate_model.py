@@ -26,6 +26,10 @@ PROJECT   = "license-plate-object-detection"
 VERSION   = 6   # latest version (2023-09-11)
 # ────────────────────────────────────────────────────────────────────────────
 
+models_dir = os.path.join(os.path.dirname(__file__), "..", "models")
+os.makedirs(models_dir, exist_ok=True)
+target_dst = os.path.join(models_dir, "license_plate_detector.pt")
+
 found = False
 try:
     rf      = Roboflow(api_key=API_KEY)
@@ -40,10 +44,9 @@ try:
         for f in files:
             if f.endswith(".pt"):
                 src = os.path.join(root, f)
-                dst = os.path.join(os.path.dirname(__file__), "license_plate_detector.pt")
-                shutil.copy(src, dst)
+                shutil.copy(src, target_dst)
                 print(f"\n[OK] Copied {src}")
-                print(f"  -> {dst}")
+                print(f"  -> {target_dst}")
                 print("\nNow restart uvicorn — Stage 2 YOLO license plate detection is ACTIVE!")
                 found = True
                 break
@@ -56,13 +59,12 @@ except Exception as err:
 if not found:
     import urllib.request
     fallback_url = "https://github.com/Muhammad-Zeerak-Khan/Automatic-License-Plate-Recognition-using-YOLOv8/raw/main/license_plate_detector.pt"
-    dst = os.path.join(os.path.dirname(__file__), "license_plate_detector.pt")
     print(f"Downloading weights directly from GitHub repository...")
     req = urllib.request.Request(fallback_url, headers={'User-Agent': 'Mozilla/5.0'})
-    with urllib.request.urlopen(req) as resp, open(dst, 'wb') as f:
+    with urllib.request.urlopen(req) as resp, open(target_dst, 'wb') as f:
         f.write(resp.read())
-    size = os.path.getsize(dst)
-    print(f"[OK] Successfully downloaded {dst} ({size} bytes).")
+    size = os.path.getsize(target_dst)
+    print(f"[OK] Successfully downloaded {target_dst} ({size} bytes).")
     print("\nStage 2 YOLO license plate detection model ('license_plate_detector.pt') is ready!")
 
 

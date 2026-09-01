@@ -87,12 +87,12 @@ flowchart TD
 
 | # | Pipeline Stage | Model File | Roboflow Dataset Name | Platform | Format | Training Environment | Classes | Source Link |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Vehicle Detector** | `backend/yolov8n.pt` | Roboflow Vehicle & Traffic Detection | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `car`, `motorcycle`, `bus`, `truck`, `auto_rickshaw`, `suv` | [Roboflow Vehicles](https://universe.roboflow.com/search?q=vehicle+detection) |
-| **2** | **ANPR License Plate** | `backend/license_plate_detector.pt` | Roboflow License Plate Detection (v6) | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `license_plate` | [Roboflow ANPR](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
-| **3** | **Helmet & Rider Safety** | `backend/safety_best.pt` | Roboflow Two-Wheeler Safety Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `helmet`, `nhelmet`, `head`, `rider` | [Roboflow Helmets](https://universe.roboflow.com/search?q=helmet+detection) |
-| **4** | **Traffic Signal State** | `backend/traffic_light_best.pt` | Roboflow Urban Traffic Light Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `red_light`, `yellow_light`, `green_light`, `off_light` | [Roboflow Signals](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
-| **5** | **Road Lane Boundary** | `backend/lane_best.pt` | Roboflow Solid Lane Markings Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `solid_white_line`, `solid_yellow_line`, `dashed_line` | [Roboflow Lanes](https://universe.roboflow.com/search?q=lane+detection) |
-| **6** | **Wrong-Way Motion** | `backend/wrong_way_best.pt` | Roboflow Sequential Trajectory Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `vehicle_vector`, `reverse_flow` | [Roboflow Trajectory](https://universe.roboflow.com/search?q=traffic+direction) |
+| **1** | **Vehicle Detector** | `models/yolov8n.pt` | Roboflow Vehicle & Traffic Detection | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `car`, `motorcycle`, `bus`, `truck`, `auto_rickshaw`, `suv` | [Roboflow Vehicles](https://universe.roboflow.com/search?q=vehicle+detection) |
+| **2** | **ANPR License Plate** | `models/license_plate_detector.pt` | Roboflow License Plate Detection (v6) | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `license_plate` | [Roboflow ANPR](https://universe.roboflow.com/jodaryle-factor-gjkmr/license-plate-object-detection) |
+| **3** | **Helmet & Rider Safety** | `models/safety_best.pt` | Roboflow Two-Wheeler Safety Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `helmet`, `nhelmet`, `head`, `rider` | [Roboflow Helmets](https://universe.roboflow.com/search?q=helmet+detection) |
+| **4** | **Traffic Signal State** | `models/traffic_light_best.pt` | Roboflow Urban Traffic Light Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `red_light`, `yellow_light`, `green_light`, `off_light` | [Roboflow Signals](https://universe.roboflow.com/traffic-signal/traffic-light-detection) |
+| **5** | **Road Lane Boundary** | `models/lane_best.pt` | Roboflow Solid Lane Markings Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `solid_white_line`, `solid_yellow_line`, `dashed_line` | [Roboflow Lanes](https://universe.roboflow.com/search?q=lane+detection) |
+| **6** | **Wrong-Way Motion** | `models/wrong_way_best.pt` | Roboflow Sequential Trajectory Dataset | Roboflow Universe | YOLOv8 PyTorch | Google Colab T4 GPU | `vehicle_vector`, `reverse_flow` | [Roboflow Trajectory](https://universe.roboflow.com/search?q=traffic+direction) |
 | **7** | **CCTV Test Stream** | `datasets/test_video.mp4` | Urban Intersection CCTV Stream | Datasets Directory | MP4 (1080p, 30fps) | Test Stream | Real-world traffic video | Included in `datasets/` |
 
 ### Annotation Coordinate Standard
@@ -192,6 +192,13 @@ Traffic_AI_Project/
 │   ├── Daily logs.pdf                 # Daily internship activity logs & progress tracker (PDF)
 │   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
 │   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
+├── models/                            # Trained YOLOv8 PyTorch AI model weight files (.pt)
+│   ├── yolov8n.pt                     # Base vehicle detection & tracking weights
+│   ├── license_plate_detector.pt      # License plate crop localization weights
+│   ├── traffic_light_best.pt          # Signal light state classifier weights
+│   ├── lane_best.pt                   # Road boundary & solid lane marking weights
+│   ├── safety_best.pt                 # Helmet & rider safety enforcement weights
+│   └── wrong_way_best.pt              # Wrong-way trajectory analyzer weights
 ├── datasets/                          # Centralized Roboflow datasets & specifications
 │   ├── dataset_sources.json           # Machine-readable dataset URLs, Colab specs & metadata
 │   ├── classes.yaml                   # YOLOv8 18-class label mapping schema
@@ -205,8 +212,7 @@ Traffic_AI_Project/
 │   ├── requirements.txt          # Python backend dependencies
 │   ├── download_plate_model.py   # Roboflow API integration script for weight updates
 │   ├── pipeline_test.py          # Standalone CLI verifier for the 5-YOLOv8 model suite
-│   ├── traffic.db                # SQLite database with seeded system records
-│   └── *.pt                      # Trained YOLOv8 model weights (.pt files)
+│   └── traffic.db                # SQLite database with seeded system records
 ├── frontend/
 │   ├── src/                      # React components, pages & API service layer
 │   │   ├── components/           # Navbar, Header, LoadingSpinner, etc.

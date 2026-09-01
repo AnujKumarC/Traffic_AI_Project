@@ -63,24 +63,34 @@ def main():
 
     base_dir = os.path.dirname(os.path.abspath(__file__))
 
+    def resolve_path(filename):
+        for candidate in [
+            os.path.join(base_dir, '..', 'models', filename),
+            os.path.join(base_dir, 'models', filename),
+            os.path.join(base_dir, filename),
+        ]:
+            if os.path.exists(candidate):
+                return candidate
+        return os.path.join(base_dir, '..', 'models', filename)
+
     print("Loading 5-YOLOv8 Model Suite + EasyOCR...")
-    vehicle_model = YOLO(os.path.join(base_dir, 'yolov8n.pt'))
+    vehicle_model = YOLO(resolve_path('yolov8n.pt'))
     
-    tl_path = os.path.join(base_dir, 'traffic_light_best.pt')
+    tl_path = resolve_path('traffic_light_best.pt')
     tl_model = YOLO(tl_path) if os.path.exists(tl_path) else None
 
-    lane_path = os.path.join(base_dir, 'lane_best.pt')
+    lane_path = resolve_path('lane_best.pt')
     lane_model = YOLO(lane_path) if os.path.exists(lane_path) else None
 
-    ww_path = os.path.join(base_dir, 'wrong_way_best.pt')
+    ww_path = resolve_path('wrong_way_best.pt')
     ww_model = YOLO(ww_path) if os.path.exists(ww_path) else None
 
-    safety_path = os.path.join(base_dir, 'safety_best.pt')
+    safety_path = resolve_path('safety_best.pt')
     safety_model = YOLO(safety_path) if os.path.exists(safety_path) else None
 
-    plate_path = os.path.join(base_dir, 'best.pt')
+    plate_path = resolve_path('license_plate_detector.pt')
     if not os.path.exists(plate_path):
-        plate_path = os.path.join(base_dir, 'license_plate_detector.pt')
+        plate_path = resolve_path('best.pt')
     plate_model = YOLO(plate_path) if os.path.exists(plate_path) else None
 
     ocr_reader = easyocr.Reader(['en'], gpu=False)

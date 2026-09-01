@@ -268,29 +268,43 @@ init_db()
 # ─────────────────────────────────────────────────────────────────────────────
 # Model Suite Initialisation
 # ─────────────────────────────────────────────────────────────────────────────
-VEHICLE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'yolov8n.pt')
+def resolve_model_path(filename: str) -> str:
+    """Look for model file in models/, training_models/, backend/models/, or backend/"""
+    base_dir = os.path.dirname(__file__)
+    candidates = [
+        os.path.join(base_dir, '..', 'models', filename),
+        os.path.join(base_dir, '..', 'training_models', filename),
+        os.path.join(base_dir, 'models', filename),
+        os.path.join(base_dir, filename),
+    ]
+    for candidate in candidates:
+        if os.path.exists(candidate):
+            return candidate
+    return candidates[0]
+
+VEHICLE_MODEL_PATH = resolve_model_path('yolov8n.pt')
 vehicle_model = YOLO(VEHICLE_MODEL_PATH if os.path.exists(VEHICLE_MODEL_PATH) else 'yolov8n.pt')
-print("[Stage 1a] YOLOv8 vehicle detector loaded.")
+print(f"[Stage 1a] YOLOv8 vehicle detector loaded from {os.path.basename(VEHICLE_MODEL_PATH)}.")
 
-TRAFFIC_LIGHT_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'traffic_light_best.pt')
+TRAFFIC_LIGHT_MODEL_PATH = resolve_model_path('traffic_light_best.pt')
 traffic_light_model = YOLO(TRAFFIC_LIGHT_MODEL_PATH) if os.path.exists(TRAFFIC_LIGHT_MODEL_PATH) else None
-print(f"[Stage 1b] Traffic Light model: {'loaded' if traffic_light_model else 'not found'}.")
+print(f"[Stage 1b] Traffic Light model: {'loaded from ' + os.path.basename(TRAFFIC_LIGHT_MODEL_PATH) if traffic_light_model else 'not found'}.")
 
-LANE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'lane_best.pt')
+LANE_MODEL_PATH = resolve_model_path('lane_best.pt')
 lane_model = YOLO(LANE_MODEL_PATH) if os.path.exists(LANE_MODEL_PATH) else None
-print(f"[Stage 1c] Lane model: {'loaded' if lane_model else 'not found'}.")
+print(f"[Stage 1c] Lane model: {'loaded from ' + os.path.basename(LANE_MODEL_PATH) if lane_model else 'not found'}.")
 
-WRONG_WAY_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'wrong_way_best.pt')
+WRONG_WAY_MODEL_PATH = resolve_model_path('wrong_way_best.pt')
 wrong_way_model = YOLO(WRONG_WAY_MODEL_PATH) if os.path.exists(WRONG_WAY_MODEL_PATH) else None
-print(f"[Stage 1d] Wrong-Way model: {'loaded' if wrong_way_model else 'not found'}.")
+print(f"[Stage 1d] Wrong-Way model: {'loaded from ' + os.path.basename(WRONG_WAY_MODEL_PATH) if wrong_way_model else 'not found'}.")
 
-SAFETY_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'safety_best.pt')
+SAFETY_MODEL_PATH = resolve_model_path('safety_best.pt')
 safety_model = YOLO(SAFETY_MODEL_PATH) if os.path.exists(SAFETY_MODEL_PATH) else None
-print(f"[Stage 1e] Safety/Helmet model: {'loaded' if safety_model else 'not found'}.")
+print(f"[Stage 1e] Safety/Helmet model: {'loaded from ' + os.path.basename(SAFETY_MODEL_PATH) if safety_model else 'not found'}.")
 
-PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'license_plate_detector.pt')
+PLATE_MODEL_PATH = resolve_model_path('license_plate_detector.pt')
 if not os.path.exists(PLATE_MODEL_PATH):
-    PLATE_MODEL_PATH = os.path.join(os.path.dirname(__file__), 'best.pt')
+    PLATE_MODEL_PATH = resolve_model_path('best.pt')
 plate_model = YOLO(PLATE_MODEL_PATH) if os.path.exists(PLATE_MODEL_PATH) else None
 print(f"[Stage 2] Plate model: {'loaded from ' + os.path.basename(PLATE_MODEL_PATH) if plate_model else 'not found'}.")
 
