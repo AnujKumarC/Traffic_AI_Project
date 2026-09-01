@@ -21,6 +21,7 @@ An end-to-end, production-grade **AI-Based Traffic Violation Detection and Autom
 - [📈 System & Audit Telemetry Schema](#-system--audit-telemetry-schema)
 - [🛠️ Tech Stack](#️-tech-stack)
 - [💻 Frontend Dashboard Views](#-frontend-dashboard-views)
+- [📄 Project Documentation & Deliverables](#-project-documentation--deliverables)
 - [📁 Repository Structure](#-repository-structure)
 - [🚀 Quick Start (Local Setup)](#-quick-start-local-setup)
 - [📡 REST API Reference](#-rest-api-reference)
@@ -171,11 +172,24 @@ The frontend web application provides a comprehensive suite of views for monitor
 
 ---
 
+---
+
+## 📄 Project Documentation & Deliverables
+
+All project documentation, internship reports, presentation decks, and activity logs are centrally organized inside the [`docs/`](docs/) directory:
+
+- 📝 **Technical Report**: [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) – Comprehensive technical report covering system design, AI model architectures, multi-pass ANPR implementation, and performance metrics.
+- 📊 **Presentation Deck**: [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) – Project presentation slides summarizing project milestones, pipeline flowchart, and dataset breakdowns.
+- 📅 **Daily Logs**: [`docs/Daily logs.pdf`](docs/Daily%20logs.pdf) – Detailed day-by-day internship development log tracking features implemented, dataset training runs, and backend/frontend updates.
+
+---
+
 ## 📁 Repository Structure
 
 ```
 Traffic_AI_Project/
 ├── docs/
+│   ├── Daily logs.pdf                 # Daily internship activity logs & progress tracker (PDF)
 │   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
 │   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
 ├── datasets/                          # Centralized Roboflow datasets & specifications
