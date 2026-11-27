@@ -98,7 +98,12 @@ flowchart TD
 ### Annotation Coordinate Standard
 
 All Roboflow dataset bounding box annotations adhere to normalized **YOLO Darknet coordinates**:
-$$\text{Bounding Box Format}: \quad \langle \text{class\_id} \rangle \quad \langle x_{\text{center}} \rangle \quad \langle y_{\text{center}} \rangle \quad \langle \text{width} \rangle \quad \langle \text{height} \rangle$$
+
+```text
+<class_id> <x_center> <y_center> <width> <height>
+```
+
+$$\text{Bounding Box Format}: \quad \langle \text{class-id} \rangle \quad \langle x_{\text{center}} \rangle \quad \langle y_{\text{center}} \rangle \quad \langle \text{width} \rangle \quad \langle \text{height} \rangle$$
 Where coordinates $x, y, w, h \in [0.0, 1.0]$ are relative to image width and height.
 
 ---
