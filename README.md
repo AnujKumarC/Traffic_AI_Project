@@ -176,8 +176,9 @@ The frontend web application provides a comprehensive suite of views for monitor
 
 ## 📄 Project Documentation & Deliverables
 
-All project documentation, internship reports, presentation decks, and activity logs are centrally organized inside the [`docs/`](docs/) directory:
+All project documentation, internship reports, certificates, presentation decks, and activity logs are centrally organized:
 
+- 📜 **Internship Certificate**: [`certificate/nvidia internship certificate.pdf`](certificate/nvidia%20internship%20certificate.pdf) – Official NVIDIA AI / Machine Learning Internship Completion Certificate.
 - 📝 **Technical Report**: [`docs/nvidia internship report.docx`](docs/nvidia%20internship%20report.docx) – Comprehensive technical report covering system design, AI model architectures, multi-pass ANPR implementation, and performance metrics.
 - 📊 **Presentation Deck**: [`docs/nvidia internship ppt.pptx`](docs/nvidia%20internship%20ppt.pptx) – Project presentation slides summarizing project milestones, pipeline flowchart, and dataset breakdowns.
 - 📅 **Daily Logs**: [`logs/Daily logs.pdf`](logs/Daily%20logs.pdf) – Detailed day-by-day internship development log tracking features implemented, dataset training runs, and backend/frontend updates.
@@ -188,6 +189,8 @@ All project documentation, internship reports, presentation decks, and activity 
 
 ```
 Traffic_AI_Project/
+├── certificate/
+│   └── nvidia internship certificate.pdf # Official NVIDIA Internship Completion Certificate (PDF)
 ├── docs/
 │   ├── nvidia internship ppt.pptx     # Project presentation slides (PowerPoint)
 │   └── nvidia internship report.docx  # Detailed project technical report (Word Document)
